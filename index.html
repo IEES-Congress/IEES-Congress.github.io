@@ -1,99 +1,171 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>IEES 2027 | International Congress on Energetic and Environmental Systems</title>
+    <title>IEES 2027 | International Conference on Energy and Environmental Systems</title>
 
-    <meta name="description" content="Official website of the International Congress on Energetic and Environmental Systems (IEES 2027).">
+    <meta name="description" content="Fifth International Conference on Energy and Environmental Systems (IEES 2027).">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ==================================
-         NAVIGATION BAR
-    =================================== -->
-
-    <header>
+    <!-- HEADER -->
+    <header class="header">
         <nav class="navbar">
 
-            <!-- IEES TRANSPARENT LOGO -->
             <a href="#home" class="logo">
-                <img src="IEES%20LOGO.png"
-                     alt="IEES 2027 Conference Logo">
+                <img src="IEES%20LOGO.png" alt="IEES 2027 Logo">
             </a>
 
-            <!-- NAVIGATION MENU -->
-            <ul class="nav-links">
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
 
-                <li>
-                    <a href="#home">Home</a>
-                </li>
-
-                <li>
-                    <a href="#about">About</a>
-                </li>
-
-                <li>
-                    <a href="#topics">Topics</a>
-                </li>
-
-                <li>
-                    <a href="#dates">Important Dates</a>
-                </li>
-
-                <li>
-                    <a href="#committee">Committees</a>
-                </li>
-
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#topics">Topics</a></li>
+                <li><a href="#dates">Important Dates</a></li>
+                <li><a href="#committee">Committees</a></li>
+                <li><a href="#submission">Submission</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
 
         </nav>
     </header>
 
 
-    <!-- ==================================
-         HOMEPAGE
-    =================================== -->
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
 
-    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
 
         <div class="hero-content">
 
-            <p class="subtitle">
-                INTERNATIONAL SCIENTIFIC CONFERENCE
-            </p>
+            <p class="hero-label">FIFTH INTERNATIONAL CONFERENCE</p>
 
             <h1>
-                International Congress on
-                Energetic and Environmental Systems
+                Energy & Environmental
+                <span>Systems</span>
             </h1>
 
-            <p>
-                Bringing together researchers, engineers and experts
-                to share scientific knowledge and innovative solutions
-                for a sustainable future.
+            <p class="hero-subtitle">
+                IEES 2027
+            </p>
+
+            <p class="hero-description">
+                Advancing Sustainable Energy Technologies,
+                Innovation and Environmental Solutions
             </p>
 
             <div class="hero-buttons">
-
-                <a href="#about" class="btn">
-                    Discover the Congress
+                <a href="#submission" class="btn btn-primary">
+                    Submit Your Paper
                 </a>
 
-                <a href="#contact" class="btn btn-outline">
-                    Contact Us
+                <a href="#about" class="btn btn-secondary">
+                    Discover the Conference
                 </a>
+            </div>
 
+            <div class="hero-info">
+                <div>
+                    <strong>2027</strong>
+                    <span>Conference Year</span>
+                </div>
+
+                <div>
+                    <strong>International</strong>
+                    <span>Scientific Event</span>
+                </div>
+
+                <div>
+                    <strong>Tunisia</strong>
+                    <span>Host Country</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- QUICK INFORMATION -->
+    <section class="quick-info">
+
+        <div class="info-item">
+            <span class="info-icon">📅</span>
+            <div>
+                <h3>Conference Date</h3>
+                <p>To be announced</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+                <h3>Venue</h3>
+                <p>Tunisia – To be announced</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <span class="info-icon">📄</span>
+            <div>
+                <h3>Paper Submission</h3>
+                <p>Call for Papers Open Soon</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+
+        <div class="section-heading">
+            <span class="section-label">WELCOME TO IEES 2027</span>
+            <h2>About the Conference</h2>
+            <div class="heading-line"></div>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-text">
+                <h3>Shaping a Sustainable Energy Future</h3>
+
+                <p>
+                    The Fifth International Conference on Energy and
+                    Environmental Systems (IEES 2027) aims to bring together
+                    researchers, academics, engineers, industry professionals
+                    and decision-makers to exchange knowledge and discuss
+                    recent advances in energy technologies and environmental
+                    sustainability.
+                </p>
+
+                <p>
+                    The conference provides an international scientific
+                    platform for presenting innovative research, sharing
+                    practical experiences and developing collaborations
+                    addressing current energy and environmental challenges.
+                </p>
+
+                <a href="#topics" class="text-link">
+                    Explore Conference Topics →
+                </a>
+            </div>
+
+            <div class="about-highlight">
+                <div class="highlight-number">05</div>
+                <h3>Fifth Edition</h3>
+                <p>
+                    Continuing the scientific exchange and international
+                    collaboration in energy and environmental systems.
+                </p>
             </div>
 
         </div>
@@ -101,63 +173,73 @@
     </section>
 
 
-    <!-- ==================================
-         ABOUT THE CONGRESS
-    =================================== -->
+    <!-- TOPICS SECTION -->
+    <section class="section topics-section" id="topics">
 
-    <section id="about" class="section">
+        <div class="section-heading">
+            <span class="section-label">SCIENTIFIC PROGRAM</span>
+            <h2>Conference Topics</h2>
+            <div class="heading-line"></div>
+            <p>
+                IEES 2027 welcomes original contributions covering,
+                but not limited to, the following research areas.
+            </p>
+        </div>
 
-        <h2>About the Congress</h2>
+        <div class="topics-grid">
 
-        <p>
-            The International Congress on Energetic and Environmental
-            Systems provides a scientific platform for researchers,
-            academics, engineers and professionals to exchange ideas,
-            present research findings and discuss recent developments
-            in energy and environmental systems.
-        </p>
-
-    </section>
-
-
-    <!-- ==================================
-         CONFERENCE TOPICS
-    =================================== -->
-
-    <section id="topics" class="section">
-
-        <h2>Conference Topics</h2>
-
-        <div class="cards">
-
-            <div class="card">
-
-                <h3>Renewable Energy</h3>
-
+            <div class="topic-card">
+                <span class="topic-number">01</span>
+                <h3>Renewable Energies and Sustainable Development</h3>
                 <p>
-                    Solar, wind, geothermal and renewable energy technologies.
+                    Solar, wind, geothermal, biomass and other renewable
+                    energy technologies.
                 </p>
-
             </div>
 
-            <div class="card">
-
-                <h3>Energy Efficiency</h3>
-
+            <div class="topic-card">
+                <span class="topic-number">02</span>
+                <h3>Hydrogen Energy, Fuel Cells and Clean Fuels Technologies</h3>
                 <p>
-                    Energy optimization, thermal systems and sustainable buildings.
+                    Hydrogen production, storage, fuel cells and
+                    sustainable fuel technologies.
                 </p>
-
             </div>
 
-            <div class="card">
-
-                <h3>Environmental Engineering</h3>
-
+            <div class="topic-card">
+                <span class="topic-number">03</span>
+                <h3>Smart Energy Systems, Storage and Energy Management</h3>
                 <p>
-                    Environmental protection and sustainable development.
+                    Smart grids, energy storage, hybrid systems and
+                    intelligent energy management.
                 </p>
+            </div>
 
+            <div class="topic-card">
+                <span class="topic-number">04</span>
+                <h3>Energy Efficiency and Thermal Systems</h3>
+                <p>
+                    Heat pumps, thermal systems, HVAC, energy conversion
+                    and waste heat recovery.
+                </p>
+            </div>
+
+            <div class="topic-card">
+                <span class="topic-number">05</span>
+                <h3>Environmental Engineering and Sustainability</h3>
+                <p>
+                    Environmental protection, pollution control,
+                    resource management and sustainable processes.
+                </p>
+            </div>
+
+            <div class="topic-card">
+                <span class="topic-number">06</span>
+                <h3>Advanced Materials and Innovative Technologies</h3>
+                <p>
+                    Advanced materials, modelling, simulation and
+                    emerging engineering applications.
+                </p>
             </div>
 
         </div>
@@ -165,68 +247,242 @@
     </section>
 
 
-    <!-- ==================================
-         IMPORTANT DATES
-    =================================== -->
+    <!-- IMPORTANT DATES -->
+    <section class="section dates-section" id="dates">
 
-    <section id="dates" class="section">
+        <div class="section-heading">
+            <span class="section-label">PLAN YOUR PARTICIPATION</span>
+            <h2>Important Dates</h2>
+            <div class="heading-line"></div>
+        </div>
 
-        <h2>Important Dates</h2>
+        <div class="dates-grid">
 
-        <p>
-            Submission deadlines and conference dates will be announced soon.
+            <div class="date-card">
+                <span class="date-icon">📝</span>
+                <h3>Paper Submission Opens</h3>
+                <p>To be announced</p>
+            </div>
+
+            <div class="date-card">
+                <span class="date-icon">📩</span>
+                <h3>Submission Deadline</h3>
+                <p>To be announced</p>
+            </div>
+
+            <div class="date-card">
+                <span class="date-icon">📢</span>
+                <h3>Notification of Acceptance</h3>
+                <p>To be announced</p>
+            </div>
+
+            <div class="date-card">
+                <span class="date-icon">🎓</span>
+                <h3>Conference Dates</h3>
+                <p>To be announced</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SUBMISSION SECTION -->
+    <section class="section submission-section" id="submission">
+
+        <div class="submission-content">
+
+            <div>
+                <span class="section-label">CALL FOR PAPERS</span>
+                <h2>Share Your Research with the International Community</h2>
+
+                <p>
+                    Researchers and professionals are invited to submit
+                    original scientific contributions related to the
+                    conference topics.
+                </p>
+            </div>
+
+            <div class="submission-buttons">
+                <a href="mailto:iees2027@example.com" class="btn btn-primary">
+                    Submit Your Paper
+                </a>
+
+                <a href="#" class="btn btn-outline">
+                    Download Template
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMMITTEES -->
+    <section class="section committee-section" id="committee">
+
+        <div class="section-heading">
+            <span class="section-label">OUR SCIENTIFIC TEAM</span>
+            <h2>Conference Committees</h2>
+            <div class="heading-line"></div>
+            <p>
+                The conference is supported by an organizing team
+                and an international scientific community.
+            </p>
+        </div>
+
+        <div class="committee-grid">
+
+            <div class="committee-card">
+                <div class="committee-icon">👥</div>
+                <h3>Honorary Committee</h3>
+                <p>
+                    Distinguished representatives and academic leaders.
+                </p>
+                <a href="#contact">View Members →</a>
+            </div>
+
+            <div class="committee-card">
+                <div class="committee-icon">🎓</div>
+                <h3>Scientific Committee</h3>
+                <p>
+                    International experts supporting the scientific quality
+                    of the conference.
+                </p>
+                <a href="#contact">View Members →</a>
+            </div>
+
+            <div class="committee-card">
+                <div class="committee-icon">⚙️</div>
+                <h3>Organizing Committee</h3>
+                <p>
+                    The team responsible for conference organization
+                    and coordination.
+                </p>
+                <a href="#contact">View Members →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PUBLICATION SECTION -->
+    <section class="section publication-section" id="publications">
+
+        <div class="section-heading">
+            <span class="section-label">SCIENTIFIC DISSEMINATION</span>
+            <h2>Publication Opportunities</h2>
+            <div class="heading-line"></div>
+        </div>
+
+        <div class="publication-content">
+
+            <div class="publication-box">
+                <h3>Conference Proceedings</h3>
+                <p>
+                    Accepted contributions may be considered for publication
+                    in conference proceedings, subject to the applicable
+                    publication arrangements.
+                </p>
+            </div>
+
+            <div class="publication-box">
+                <h3>Special Issues and Journals</h3>
+                <p>
+                    Selected high-quality contributions may be considered
+                    for publication in partner journals, subject to their
+                    editorial policies and peer-review processes.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="publication-note">
+            Publication arrangements will be announced after confirmation
+            by the relevant publishers and journals.
         </p>
 
     </section>
 
 
-    <!-- ==================================
-         ORGANIZING COMMITTEES
-    =================================== -->
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
 
-    <section id="committee" class="section">
+        <div class="section-heading">
+            <span class="section-label">GET IN TOUCH</span>
+            <h2>Contact the Organizing Committee</h2>
+            <div class="heading-line"></div>
+            <p>
+                For further information about IEES 2027,
+                please contact the organizing committee.
+            </p>
+        </div>
 
-        <h2>Organizing and Scientific Committees</h2>
+        <div class="contact-box">
 
-        <p>
-            Committee members will be announced soon.
-        </p>
+            <div class="contact-item">
+                <span>✉</span>
+                <div>
+                    <h3>Email</h3>
+                    <p>iees2027@example.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>📍</span>
+                <div>
+                    <h3>Location</h3>
+                    <p>Tunisia</p>
+                </div>
+            </div>
+
+        </div>
 
     </section>
 
 
-    <!-- ==================================
-         CONTACT
-    =================================== -->
+    <!-- FOOTER -->
+    <footer class="footer">
 
-    <section id="contact" class="section">
+        <div class="footer-content">
 
-        <h2>Contact Us</h2>
+            <div class="footer-brand">
+                <h2>IEES <span>2027</span></h2>
+                <p>
+                    Fifth International Conference on Energy
+                    and Environmental Systems.
+                </p>
+            </div>
 
-        <p>
-            For further information, please contact the organizing committee.
-        </p>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#about">About</a>
+                <a href="#topics">Topics</a>
+                <a href="#dates">Important Dates</a>
+                <a href="#submission">Submission</a>
+            </div>
 
-    </section>
+            <div class="footer-links">
+                <h3>Information</h3>
+                <a href="#committee">Committees</a>
+                <a href="#publications">Publications</a>
+                <a href="#contact">Contact</a>
+            </div>
 
+        </div>
 
-    <!-- ==================================
-         FOOTER
-    =================================== -->
-
-    <footer>
-
-        <p>
-            &copy; 2027 International Congress on Energetic and
-            Environmental Systems. All rights reserved.
-        </p>
+        <div class="footer-bottom">
+            <p>
+                © 2027 IEES – International Conference on Energy
+                and Environmental Systems. All rights reserved.
+            </p>
+        </div>
 
     </footer>
 
 
-    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
-
 </html>
