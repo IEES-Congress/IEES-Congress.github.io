@@ -1,56 +1,106 @@
 
-// =========================================
-// IEES 2027 - WEBSITE JAVASCRIPT
-// =========================================
+// ==========================================
+// IEES 2027
+// WEBSITE JAVASCRIPT
+// ==========================================
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // Mobile navigation menu
+    // MOBILE NAVIGATION
+
     const menuToggle = document.querySelector(".menu-toggle");
     const navLinks = document.querySelector(".nav-links");
 
     if (menuToggle && navLinks) {
 
-        // Open and close menu
         menuToggle.addEventListener("click", function () {
+
             navLinks.classList.toggle("active");
 
-            const isOpen = navLinks.classList.contains("active");
+            const menuIsOpen = navLinks.classList.contains("active");
 
-            menuToggle.setAttribute("aria-expanded", isOpen);
-            menuToggle.innerHTML = isOpen ? "&times;" : "&#9776;";
+            menuToggle.setAttribute("aria-expanded", menuIsOpen);
+
+            menuToggle.innerHTML = menuIsOpen ? "&times;" : "&#9776;";
+
         });
 
-        // Close menu after clicking a navigation link
-        const links = navLinks.querySelectorAll("a");
+        // CLOSE MENU AFTER CLICKING A LINK
 
-        links.forEach(function (link) {
+        const navigationLinks = navLinks.querySelectorAll("a");
+
+        navigationLinks.forEach(function (link) {
+
             link.addEventListener("click", function () {
+
                 navLinks.classList.remove("active");
+
                 menuToggle.setAttribute("aria-expanded", "false");
+
                 menuToggle.innerHTML = "&#9776;";
+
             });
+
         });
 
-        // Close menu when clicking outside
+        // CLOSE MENU WHEN CLICKING OUTSIDE
+
         document.addEventListener("click", function (event) {
+
             if (
                 !menuToggle.contains(event.target) &&
                 !navLinks.contains(event.target)
             ) {
+
                 navLinks.classList.remove("active");
+
                 menuToggle.setAttribute("aria-expanded", "false");
+
                 menuToggle.innerHTML = "&#9776;";
+
             }
+
+        });
+
+        // CLOSE MENU WHEN WINDOW IS RESIZED
+
+        window.addEventListener("resize", function () {
+
+            if (window.innerWidth > 768) {
+
+                navLinks.classList.remove("active");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.innerHTML = "&#9776;";
+
+            }
+
         });
 
     }
 
-    // Automatically update the footer year
-    const yearElement = document.querySelector(".footer-year");
 
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
-    }
+    // AUTOMATICALLY HIGHLIGHT CURRENT PAGE
+
+    const currentPage = window.location.pathname.split("/").pop() || "index.html";
+
+    const allNavigationLinks = document.querySelectorAll(".nav-links a");
+
+    allNavigationLinks.forEach(function (link) {
+
+        const linkPage = link.getAttribute("href");
+
+        if (linkPage === currentPage) {
+
+            link.classList.add("active");
+
+        } else {
+
+            link.classList.remove("active");
+
+        }
+
+    });
 
 });
