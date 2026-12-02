@@ -1,5 +1,8 @@
 
-/* GENERAL SETTINGS */
+/* ========================================
+   GENERAL SETTINGS
+======================================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -17,10 +20,14 @@ body {
     background-color: #ffffff;
 }
 
-/* NAVIGATION BAR */
+
+/* ========================================
+   NAVIGATION BAR
+======================================== */
+
 header {
     background-color: #ffffff;
-    padding: 12px 7%;
+    padding: 10px 7%;
     border-bottom: 1px solid #eeeeee;
 }
 
@@ -31,7 +38,8 @@ header {
     flex-wrap: wrap;
 }
 
-/* TRANSPARENT IEES CONFERENCE LOGO */
+/* IEES TRANSPARENT LOGO */
+
 .navbar .logo {
     display: flex;
     align-items: center;
@@ -40,34 +48,42 @@ header {
 }
 
 .navbar .logo img {
-    height: 70px;
+    height: 90px;
     width: auto;
-    max-width: 200px;
+    max-width: 230px;
     object-fit: contain;
     display: block;
-    background-color: transparent;
+    background: transparent;
     border: none;
 }
 
 /* NAVIGATION LINKS */
+
 .nav-links {
     display: flex;
     list-style: none;
     gap: 25px;
     flex-wrap: wrap;
+    align-items: center;
 }
 
 .nav-links a {
-    color: white;
+    color: #000000;
     text-decoration: none;
-    font-size: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
     color: #f0b429;
 }
 
-/* HOMEPAGE BANNER */
+
+/* ========================================
+   HOMEPAGE BANNER
+======================================== */
+
 .hero {
     min-height: 570px;
     background: linear-gradient(120deg, #102b46, #176b87);
@@ -101,7 +117,11 @@ header {
     margin-bottom: 30px;
 }
 
-/* BUTTONS */
+
+/* ========================================
+   BUTTONS
+======================================== */
+
 .hero-buttons {
     display: flex;
     justify-content: center;
@@ -117,6 +137,7 @@ header {
     border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
+    transition: all 0.3s ease;
 }
 
 .btn:hover {
@@ -129,7 +150,11 @@ header {
     color: white;
 }
 
-/* CONTENT SECTIONS */
+
+/* ========================================
+   CONTENT SECTIONS
+======================================== */
+
 .section {
     padding: 75px 10%;
     text-align: center;
@@ -147,7 +172,11 @@ header {
     font-size: 17px;
 }
 
-/* TOPIC CARDS */
+
+/* ========================================
+   CONFERENCE TOPIC CARDS
+======================================== */
+
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -168,7 +197,11 @@ header {
     margin-bottom: 15px;
 }
 
-/* FOOTER */
+
+/* ========================================
+   FOOTER
+======================================== */
+
 footer {
     background-color: #102b46;
     color: white;
@@ -176,11 +209,15 @@ footer {
     text-align: center;
 }
 
-/* MOBILE DESIGN */
+
+/* ========================================
+   MOBILE DESIGN
+======================================== */
+
 @media (max-width: 768px) {
 
     header {
-        padding: 15px 5%;
+        padding: 12px 5%;
     }
 
     .navbar {
@@ -188,15 +225,25 @@ footer {
         gap: 15px;
     }
 
+    /* Mobile logo */
+
     .navbar .logo img {
-        height: 60px;
-        max-width: 180px;
+        height: 75px;
+        max-width: 200px;
     }
+
+    /* Mobile navigation */
 
     .nav-links {
         justify-content: center;
         gap: 12px;
     }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    /* Mobile homepage */
 
     .hero {
         padding: 60px 6%;
@@ -206,7 +253,17 @@ footer {
         font-size: 32px;
     }
 
+    .hero-content > p:not(.subtitle) {
+        font-size: 16px;
+    }
+
+    /* Mobile sections */
+
     .section {
         padding: 50px 6%;
+    }
+
+    .section h2 {
+        font-size: 27px;
     }
 }
