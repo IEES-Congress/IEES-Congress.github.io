@@ -273,3 +273,43 @@ footer {
         font-size: 27px;
     }
 }
+
+/* FIX: FORCE NAVIGATION MENU TO BE VISIBLE */
+
+header .navbar {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+header .navbar .nav-links {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 25px !important;
+    list-style: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: transparent !important;
+}
+
+header .navbar .nav-links li {
+    display: block !important;
+    visibility: visible !important;
+}
+
+header .navbar .nav-links li a {
+    display: inline-block !important;
+    color: #000000 !important;
+    background: transparent !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+header .navbar .nav-links li a:hover {
+    color: #f0b429 !important;
+}
