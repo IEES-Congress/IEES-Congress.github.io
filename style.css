@@ -1,88 +1,314 @@
-:root{--bg:#eef4f2;--alt:#dfeae6;--ink:#12262b;--mut:#4a6168;--deep:#0b3c49;--on:#f2f8f6;--sun:#f2b705;--leaf:#2f7d5b;--line:#bcd0ca;--err:#b3261e;
---d:"Bricolage Grotesque",system-ui,sans-serif;--b:"Source Serif 4",Georgia,serif}
-@media(prefers-color-scheme:dark){:root{--bg:#0c1c20;--alt:#112a30;--ink:#e3eeeb;--mut:#9db5b0;--deep:#08262e;--line:#25444b;--leaf:#5fc29a;--err:#ff8a80}}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.1rem/1.65 var(--b)}
-h1,h2,h3{font-family:var(--d);line-height:1.1;margin:0}
-h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-bottom:1.2rem}
-h3{font-size:1.2rem;margin-bottom:.3rem}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.skip{position:absolute;left:-999px;background:var(--sun);color:#1b1400;padding:.5rem 1rem;z-index:20}
-.skip:focus{left:0}
-.wrap{max-width:68rem;margin:0 auto}
-.site-header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:.8rem clamp(1rem,4vw,3rem);background:var(--deep);color:var(--on)}
-.brand{font:800 1.4rem var(--d);text-decoration:none}.brand span{color:var(--sun)}
-nav{display:flex;gap:1.2rem;align-items:center;font:500 .95rem var(--d)}
-nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:6px}
-.pill{background:var(--sun);color:#1b1400;padding:.4rem .9rem;border-radius:99px}
-.menu-btn{display:none;background:none;color:inherit;border:1px solid currentColor;border-radius:99px;padding:.35rem .9rem;font:500 1rem var(--d);cursor:pointer}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;max-width:68rem;margin:0 auto;padding:clamp(2.5rem,7vw,6rem) clamp(1rem,4vw,3rem)}
-.meta{font:700 1rem var(--d);color:var(--leaf);margin:0 0 1rem}
-.hero h1{font-size:clamp(2.1rem,5.4vw,4.1rem);font-weight:800;letter-spacing:-.02em}
-.lead{color:var(--mut);font-size:1.25rem;max-width:34rem;margin:1.2rem 0 1.8rem}
-.actions{display:flex;flex-wrap:wrap;gap:.8rem}
-.btn{display:inline-block;border:2px solid var(--deep);background:var(--deep);color:var(--on);font:700 1rem var(--d);padding:.75rem 1.4rem;border-radius:99px;text-decoration:none;cursor:pointer}
-.btn:hover{background:var(--leaf);border-color:var(--leaf)}
-.btn.ghost{background:none;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--bg)}
-.countdown{margin:1.6rem 0 0;font:500 1rem var(--d);color:var(--mut)}
-.art{width:100%;height:auto}.sun{fill:var(--sun)}.tw,.blades path{fill:var(--deep)}.w1{fill:var(--leaf)}.w2{fill:var(--deep)}
-@media(prefers-color-scheme:dark){.tw,.blades path{fill:var(--ink)}}
-.blades{animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.band{background:var(--deep);color:var(--on)}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;max-width:68rem;margin:0 auto;padding:1.6rem clamp(1rem,4vw,3rem)}
-.facts dt{font-size:.9rem;opacity:.8}.facts dd{margin:0;font:800 1.7rem var(--d)}
-.section{padding:clamp(3rem,7vw,5rem) clamp(1rem,4vw,3rem)}.alt{background:var(--alt)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
-.grid3{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
-.grid3 li{border-top:3px solid var(--leaf);padding-top:.8rem}.grid3 p{margin:0;color:var(--mut);font-size:1rem}
-.note{color:var(--mut);margin:-.6rem 0 1.5rem}
-.checks{padding-left:1.2rem}.checks li{margin:.3rem 0}
-.dates{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:3px solid var(--leaf);align-self:start}
-.dates li{padding:.6rem 0}.dates time{display:block;font:700 1.05rem var(--d)}.dates span{color:var(--mut)}
-.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
-.tabs button{font:700 1rem var(--d);padding:.55rem 1.2rem;border-radius:99px;border:2px solid var(--deep);background:none;color:var(--ink);cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--deep);color:var(--on)}
-.tl{list-style:none;padding:0;margin:1rem 0 0}
-.tl li{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
-.tl time{font:700 1.05rem var(--d);color:var(--leaf)}
-.grid2{list-style:none;padding:0;margin:0 0 2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 2.5rem}
-.grid2 li{display:flex;gap:1rem;align-items:center}.grid2 p{margin:0;color:var(--mut);font-size:1rem}
-.av{flex:none;width:3.6rem;height:3.6rem;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:#1b1400;font:800 1.1rem var(--d)}
-.sub{margin-bottom:.5rem}
-.scroll{overflow-x:auto}
-table{width:100%;border-collapse:collapse;font-size:1.05rem}
-th,td{text-align:left;padding:.9rem 1rem;border-bottom:1px solid var(--line)}
-thead th{font-family:var(--d);background:var(--deep);color:var(--on)}tbody th{font-family:var(--d)}
-.sponsors{list-style:none;padding:0;margin:.8rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
-.sponsors li{border:2px dashed var(--line);border-radius:.5rem;padding:1rem;text-align:center;color:var(--mut)}
-details{border-bottom:1px solid var(--line);padding:1rem 0}
-summary{font:700 1.1rem var(--d);cursor:pointer}details p{margin:.6rem 0 0;color:var(--mut)}
-form{display:grid;gap:1.1rem;max-width:36rem}
-label{display:grid;gap:.35rem;font:500 1rem var(--d)}
-input:not([type=checkbox]),select{font:1.05rem var(--b);padding:.7rem .9rem;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:.5rem}
-input.bad{border-color:var(--err)}.check{display:block;font-family:var(--b)}
-.err{display:block;color:var(--err);min-height:1.2em;font-size:.9rem}
-form .btn{justify-self:start}.ok{margin:0;font-weight:600;color:var(--leaf)}
-.site-footer{background:var(--deep);color:var(--on);padding:2rem clamp(1rem,4vw,3rem);font-size:1rem}
-.foot{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}.foot p{margin:0}
-@media(max-width:56rem){
-.menu-btn{display:block}
-nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:1rem;padding:1.2rem clamp(1rem,4vw,3rem);background:var(--deep)}
-nav.open{display:flex}
-.hero,.two,.grid2{grid-template-columns:1fr}.art{max-width:20rem}
-.facts{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.blades{animation:none}}
-.strip{display:flex;justify-content:center;align-items:center;gap:1.5rem;flex-wrap:wrap;background:var(--sun);color:#1b1400;padding:.8rem 1rem;font:500 1rem var(--d)}
-.strip p{margin:0}.strip a{font-weight:700;text-underline-offset:4px}
-.deep{background:var(--deep);color:var(--on)}.deep .note{color:#b9d1cb}
-.cards{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.cards li{border:1px solid #2c5a66;border-radius:.6rem;padding:1.2rem}.cards p{margin:0;font-size:1rem;opacity:.85}
-.fine{font-size:.95rem;opacity:.85;max-width:44rem}
-.sub2{margin:2rem 0 .8rem}
-.bio-btn{margin-top:.4rem;background:none;border:0;padding:0;color:var(--leaf);font:700 .95rem var(--d);text-decoration:underline;cursor:pointer}
-dialog{max-width:30rem;width:calc(100% - 2rem);border:0;border-radius:.8rem;padding:1.8rem;background:var(--bg);color:var(--ink)}
-dialog::backdrop{background:rgba(0,0,0,.55)}dialog p{color:var(--mut)}
-.sponsors+.btn{margin-top:1.2rem}
-@media(max-width:56rem){.cards{grid-template-columns:1fr}}
+
+/* ==========================================
+   1. GENERAL SETTINGS
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #263445;
+    background-color: #ffffff;
+}
+
+
+/* ==========================================
+   2. NAVIGATION BAR
+========================================== */
+
+header {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 10px 7%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.navbar {
+    width: 100%;
+    min-height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+
+/* IEES LOGO */
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+    background: transparent;
+}
+
+.navbar .logo img {
+    height: 90px;
+    width: auto;
+    max-width: 230px;
+    object-fit: contain;
+    display: block;
+    background: transparent;
+    border: none;
+}
+
+/* NAVIGATION MENU */
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+}
+
+.nav-links li {
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+/* FORCE MENU TEXT TO BLACK */
+
+.nav-links li a,
+.nav-links li a:link,
+.nav-links li a:visited,
+.nav-links li a:active {
+    color: #000000 !important;
+    background-color: transparent !important;
+    text-decoration: none !important;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    display: inline-block;
+    padding: 5px 0;
+    visibility: visible;
+    opacity: 1;
+    transition: color 0.3s ease;
+}
+
+/* MENU HOVER */
+
+.nav-links li a:hover {
+    color: #f0b429 !important;
+    background-color: transparent !important;
+}
+
+
+/* ==========================================
+   3. HOMEPAGE BANNER
+========================================== */
+
+.hero {
+    min-height: 570px;
+    background: linear-gradient(120deg, #102b46, #176b87);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 10%;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-content {
+    max-width: 950px;
+}
+
+.subtitle {
+    color: #f0b429;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-content > p:not(.subtitle) {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   4. BUTTONS
+========================================== */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #f0b429;
+    color: #102b46;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+}
+
+
+/* ==========================================
+   5. CONTENT SECTIONS
+========================================== */
+
+.section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #102b46;
+    margin-bottom: 25px;
+}
+
+.section > p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 17px;
+}
+
+
+/* ==========================================
+   6. CONFERENCE TOPIC CARDS
+========================================== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    padding: 30px;
+    background-color: #f2f6fa;
+    border-radius: 10px;
+    border-bottom: 4px solid #176b87;
+    text-align: left;
+}
+
+.card h3 {
+    color: #176b87;
+    margin-bottom: 15px;
+}
+
+
+/* ==========================================
+   7. FOOTER
+========================================== */
+
+footer {
+    background-color: #102b46;
+    color: #ffffff;
+    padding: 25px;
+    text-align: center;
+}
+
+
+/* ==========================================
+   8. MOBILE DESIGN
+========================================== */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 12px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar .logo img {
+        height: 75px;
+        max-width: 200px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links li a {
+        font-size: 14px;
+        color: #000000 !important;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-content > p:not(.subtitle) {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 50px 6%;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+}
+
+
+/* ==========================================
+   9. SMALL MOBILE SCREENS
+========================================== */
+
+@media (max-width: 400px) {
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links li a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
