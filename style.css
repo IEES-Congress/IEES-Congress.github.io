@@ -81,7 +81,7 @@ header {
     padding: 0;
 }
 
-/* MENU TEXT */
+/* FORCE MENU TEXT TO BLACK */
 
 .nav-links li a,
 .nav-links li a:link,
@@ -202,7 +202,7 @@ header {
 
 
 /* ==========================================
-   6. CONGRESS TOPIC CARDS
+   6. CONFERENCE TOPIC CARDS
 ========================================== */
 
 .cards {
