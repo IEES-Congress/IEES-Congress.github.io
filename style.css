@@ -109,38 +109,41 @@ header {
 
 
 
+
 /* ==========================================
-   3. HOMEPAGE HERO
+   3. IEES HOMEPAGE HERO
 ========================================== */
 
 .hero {
-    min-height: 650px;
+    min-height: 680px;
 
     background:
-        linear-gradient(
-            90deg,
-            rgba(5, 29, 27, 0.94) 0%,
-            rgba(5, 29, 27, 0.78) 48%,
-            rgba(5, 29, 27, 0.18) 100%
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(69, 94, 160, 0.35),
+            transparent 55%
         ),
-        url("images/iees-hero.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+        linear-gradient(
+            135deg,
+            #11182f 0%,
+            #202b4c 55%,
+            #17213b 100%
+        );
 
     display: flex;
     align-items: center;
-    justify-content: flex-start;
+    justify-content: center;
 
-    padding: 75px 10%;
+    padding: 90px 8%;
 
+    text-align: center;
     color: #ffffff;
-    text-align: left;
 }
 
 .hero-content {
-    max-width: 900px;
+    width: 100%;
+    max-width: 1050px;
+    margin: auto;
 }
 
 /* TOP LABEL */
@@ -148,84 +151,216 @@ header {
 .hero-label {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 12px;
 
-    padding: 12px 20px;
+    padding: 11px 23px;
     margin-bottom: 35px;
 
-    border: 1px solid rgba(255,255,255,0.25);
-    border-radius: 40px;
+    border: 1px solid rgba(119, 215, 230, 0.35);
+    border-radius: 50px;
 
-    background: rgba(255,255,255,0.10);
+    background: rgba(255, 255, 255, 0.06);
 
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 1px;
+    color: #c5d9ed;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
 }
 
-/* GREEN DOT */
+/* STATUS DOT */
 
 .status-dot {
-    width: 10px;
-    height: 10px;
+    width: 9px;
+    height: 9px;
 
     border-radius: 50%;
-    background: #55dfa0;
+    background: #55d6df;
 
-    box-shadow: 0 0 12px #55dfa0;
+    box-shadow: 0 0 12px rgba(85, 214, 223, 0.8);
 }
 
 /* MAIN TITLE */
 
 .hero h1 {
-    font-size: 55px;
-    line-height: 1.15;
-    font-weight: 800;
+    font-family: "Segoe UI", Arial, sans-serif;
 
-    margin-bottom: 25px;
-    max-width: 900px;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1.2;
+
+    max-width: 1000px;
+    margin: 0 auto 25px;
+
+    color: #ffffff;
 }
 
 .hero h1 span {
     display: block;
-    color: #55dfa0;
+    color: #65d5df;
+    margin-top: 8px;
+}
+
+/* DECORATIVE LINE */
+
+.hero-line {
+    width: 75px;
+    height: 4px;
+
+    margin: 28px auto;
+
+    background: linear-gradient(
+        90deg,
+        #65d5df,
+        #8b9cf2
+    );
+
+    border-radius: 5px;
 }
 
 /* DESCRIPTION */
 
 .hero-description {
-    max-width: 760px;
+    max-width: 790px;
 
+    margin: 0 auto 35px;
+
+    color: #cbd4e4;
+
+    font-family: "Segoe UI", Arial, sans-serif;
     font-size: 18px;
-    line-height: 1.7;
-
-    color: #e0e9e7;
-    margin-bottom: 30px;
+    line-height: 1.8;
 }
 
 /* EVENT INFORMATION */
 
 .hero-info {
     display: flex;
-    flex-wrap: wrap;
-    gap: 35px;
+    align-items: center;
+    justify-content: center;
 
-    margin-bottom: 35px;
+    flex-wrap: wrap;
+    gap: 40px;
+
+    margin-bottom: 38px;
 }
 
 .hero-info div {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 11px;
 
+    color: #ffffff;
     font-size: 16px;
-    font-weight: bold;
+    font-weight: 600;
 }
 
 .info-icon {
-    color: #55dfa0;
-    font-size: 23px;
+    color: #65d5df;
+    font-size: 22px;
 }
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    padding: 16px 27px;
+
+    background: #65d5df;
+    color: #17213b;
+
+    border: 1px solid #65d5df;
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.45);
+}
+
+.btn-outline:hover {
+    background: #ffffff;
+    color: #17213b;
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 620px;
+        padding: 70px 6%;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-label {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .hero-info {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-label {
+        padding: 9px 13px;
+    }
+}
+
 
 /* ==========================================
    4. HERO BUTTONS
