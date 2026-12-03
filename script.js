@@ -1,106 +1,119 @@
 
-// ==========================================
-// IEES 2027
-// WEBSITE JAVASCRIPT
-// ==========================================
+/* ==========================================
+   1. SMOOTH SCROLLING
+========================================== */
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // MOBILE NAVIGATION
+    const navLinks = document.querySelectorAll(".nav-links a");
 
-    const menuToggle = document.querySelector(".menu-toggle");
-    const navLinks = document.querySelector(".nav-links");
+    navLinks.forEach(function (link) {
 
-    if (menuToggle && navLinks) {
+        link.addEventListener("click", function (event) {
 
-        menuToggle.addEventListener("click", function () {
+            const targetId = this.getAttribute("href");
 
-            navLinks.classList.toggle("active");
+            if (targetId && targetId.startsWith("#")) {
 
-            const menuIsOpen = navLinks.classList.contains("active");
+                const targetSection = document.querySelector(targetId);
 
-            menuToggle.setAttribute("aria-expanded", menuIsOpen);
+                if (targetSection) {
+                    event.preventDefault();
 
-            menuToggle.innerHTML = menuIsOpen ? "&times;" : "&#9776;";
-
-        });
-
-        // CLOSE MENU AFTER CLICKING A LINK
-
-        const navigationLinks = navLinks.querySelectorAll("a");
-
-        navigationLinks.forEach(function (link) {
-
-            link.addEventListener("click", function () {
-
-                navLinks.classList.remove("active");
-
-                menuToggle.setAttribute("aria-expanded", "false");
-
-                menuToggle.innerHTML = "&#9776;";
-
-            });
-
-        });
-
-        // CLOSE MENU WHEN CLICKING OUTSIDE
-
-        document.addEventListener("click", function (event) {
-
-            if (
-                !menuToggle.contains(event.target) &&
-                !navLinks.contains(event.target)
-            ) {
-
-                navLinks.classList.remove("active");
-
-                menuToggle.setAttribute("aria-expanded", "false");
-
-                menuToggle.innerHTML = "&#9776;";
-
+                    targetSection.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+                }
             }
 
         });
 
-        // CLOSE MENU WHEN WINDOW IS RESIZED
+    });
 
-        window.addEventListener("resize", function () {
 
-            if (window.innerWidth > 768) {
+    /* ==========================================
+       2. ACTIVE NAVIGATION MENU
+    ========================================== */
 
-                navLinks.classList.remove("active");
+    const sections = document.querySelectorAll("section[id]");
 
-                menuToggle.setAttribute("aria-expanded", "false");
+    function updateActiveLink() {
 
-                menuToggle.innerHTML = "&#9776;";
+        let currentSection = "";
 
+        sections.forEach(function (section) {
+
+            const sectionTop = section.offsetTop - 150;
+            const sectionBottom = sectionTop + section.offsetHeight;
+
+            if (
+                window.scrollY >= sectionTop &&
+                window.scrollY < sectionBottom
+            ) {
+                currentSection = section.getAttribute("id");
+            }
+
+        });
+
+        navLinks.forEach(function (link) {
+
+            link.classList.remove("active");
+
+            if (link.getAttribute("href") === "#" + currentSection) {
+                link.classList.add("active");
             }
 
         });
 
     }
 
+    window.addEventListener("scroll", updateActiveLink);
 
-    // AUTOMATICALLY HIGHLIGHT CURRENT PAGE
+    updateActiveLink();
 
-    const currentPage = window.location.pathname.split("/").pop() || "index.html";
 
-    const allNavigationLinks = document.querySelectorAll(".nav-links a");
+    /* ==========================================
+       3. HERO BUTTONS SMOOTH SCROLLING
+    ========================================== */
 
-    allNavigationLinks.forEach(function (link) {
+    const heroButtons = document.querySelectorAll(".hero-buttons a");
 
-        const linkPage = link.getAttribute("href");
+    heroButtons.forEach(function (button) {
 
-        if (linkPage === currentPage) {
+        button.addEventListener("click", function (event) {
 
-            link.classList.add("active");
+            const targetId = this.getAttribute("href");
 
-        } else {
+            if (targetId && targetId.startsWith("#")) {
 
-            link.classList.remove("active");
+                const targetSection = document.querySelector(targetId);
 
-        }
+                if (targetSection) {
+                    event.preventDefault();
+
+                    targetSection.scrollIntoView({
+                        behavior: "smooth"
+                    });
+                }
+            }
+
+        });
 
     });
+
+
+    /* ==========================================
+       4. CURRENT YEAR IN FOOTER
+    ========================================== */
+
+    const footer = document.querySelector("footer p");
+
+    if (footer) {
+        footer.innerHTML = footer.innerHTML.replace(
+            /©\s*\d{4}/,
+            "© 2027"
+        );
+    }
 
 });
