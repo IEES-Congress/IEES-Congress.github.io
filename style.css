@@ -108,74 +108,210 @@ header {
 }
 
 
+
 /* ==========================================
-   3. HOMEPAGE BANNER
+   3. HOMEPAGE HERO
 ========================================== */
 
 .hero {
-    min-height: 570px;
-    background: linear-gradient(120deg, #102b46, #176b87);
+    min-height: 650px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 29, 27, 0.94) 0%,
+            rgba(5, 29, 27, 0.78) 48%,
+            rgba(5, 29, 27, 0.18) 100%
+        ),
+        url("images/iees-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
     display: flex;
     align-items: center;
-    justify-content: center;
-    padding: 80px 10%;
-    text-align: center;
+    justify-content: flex-start;
+
+    padding: 75px 10%;
+
     color: #ffffff;
+    text-align: left;
 }
 
 .hero-content {
-    max-width: 950px;
+    max-width: 900px;
 }
 
-.subtitle {
-    color: #f0b429;
+/* TOP LABEL */
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 20px;
+    margin-bottom: 35px;
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 40px;
+
+    background: rgba(255,255,255,0.10);
+
+    font-size: 14px;
     font-weight: bold;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
+    letter-spacing: 1px;
 }
+
+/* GREEN DOT */
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+    background: #55dfa0;
+
+    box-shadow: 0 0 12px #55dfa0;
+}
+
+/* MAIN TITLE */
 
 .hero h1 {
-    font-size: 46px;
-    line-height: 1.2;
+    font-size: 55px;
+    line-height: 1.15;
+    font-weight: 800;
+
     margin-bottom: 25px;
+    max-width: 900px;
 }
 
-.hero-content > p:not(.subtitle) {
-    font-size: 19px;
+.hero h1 span {
+    display: block;
+    color: #55dfa0;
+}
+
+/* DESCRIPTION */
+
+.hero-description {
+    max-width: 760px;
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    color: #e0e9e7;
     margin-bottom: 30px;
 }
 
+/* EVENT INFORMATION */
+
+.hero-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+
+    margin-bottom: 35px;
+}
+
+.hero-info div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.info-icon {
+    color: #55dfa0;
+    font-size: 23px;
+}
 
 /* ==========================================
-   4. BUTTONS
+   4. HERO BUTTONS
 ========================================== */
 
 .hero-buttons {
     display: flex;
-    justify-content: center;
-    gap: 15px;
     flex-wrap: wrap;
+    gap: 15px;
 }
 
 .btn {
-    display: inline-block;
-    background-color: #f0b429;
-    color: #102b46;
-    padding: 13px 25px;
-    border-radius: 5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 17px 25px;
+
+    background: #20a66b;
+    color: #ffffff;
+
+    border-radius: 9px;
     text-decoration: none;
     font-weight: bold;
-    transition: all 0.3s ease;
+
+    transition: 0.3s ease;
 }
 
 .btn:hover {
-    background-color: #ffffff;
+    background: #168b58;
+    transform: translateY(-3px);
 }
 
 .btn-outline {
-    background: transparent;
-    border: 2px solid #ffffff;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.45);
     color: #ffffff;
+}
+
+.btn-outline:hover {
+    background: #ffffff;
+    color: #102b46;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 600px;
+        padding: 65px 6%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-info {
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .hero-label {
+        font-size: 11px;
+    }
+
+    .btn {
+        padding: 14px 18px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
 }
 
 
