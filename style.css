@@ -183,23 +183,19 @@ header {
 
 /* MAIN TITLE */
 
-.hero h1 {
-    font-family: "Segoe UI", Arial, sans-serif;
-
-    font-size: 54px;
-    font-weight: 700;
-    line-height: 1.2;
-
-    max-width: 1000px;
-    margin: 0 auto 25px;
-
-    color: #ffffff;
-}
-
 .hero h1 span {
     display: block;
-    color: #65d5df;
-    margin-top: 8px;
+
+    background: linear-gradient(
+        90deg,
+        #35A878 0%,
+        #70D6A5 50%,
+        #B5F0D0 100%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
 /* DECORATIVE LINE */
