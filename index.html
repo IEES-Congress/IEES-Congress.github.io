@@ -6,94 +6,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>IEES 2027 | International Congress on Energetic and Environmental Systems</title>
-
-    <meta name="description" content="Official website of the International Congress on Energetic and Environmental Systems (IEES 2027).">
+    <title>IEES 2027 | International Congress</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ==================================
-         HEADER AND NAVIGATION
-    =================================== -->
+    <!-- ================= HEADER ================= -->
 
     <header>
         <nav class="navbar">
 
-            <!-- CONGRESS LOGO -->
-            <a href="#home" class="logo">
-                <img src="IEES%20LOGO.png"
-                     alt="IEES 2027 Logo">
-            </a>
+            <!-- LOGO -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/IEES%20LOGO.png" alt="IEES 2027 Logo">
+                </a>
+            </div>
 
-            <!-- MAIN NAVIGATION MENU -->
+            <!-- NAVIGATION MENU -->
             <ul class="nav-links">
 
                 <li>
-                    <a href="#home">Home</a>
+                    <a href="index.html" class="active">HOME</a>
                 </li>
 
-                <!-- ABOUT DROPDOWN -->
                 <li class="dropdown">
-                    <a href="#about">About <span>⌄</span></a>
+                    <a href="about.html">ABOUT</a>
 
                     <ul class="dropdown-menu">
-                        <li><a href="#about">About the Congress</a></li>
-                        <li><a href="#topics">Congress Topics</a></li>
-                        <li><a href="#dates">Important Dates</a></li>
+                        <li>
+                            <a href="about.html">About the Congress</a>
+                        </li>
+                        <li>
+                            <a href="topics.html">Congress Topics</a>
+                        </li>
+                        <li>
+                            <a href="important-dates.html">Important Dates</a>
+                        </li>
                     </ul>
                 </li>
 
-                <!-- COMMITTEES DROPDOWN -->
                 <li class="dropdown">
-                    <a href="#committees">Committees <span>⌄</span></a>
+                    <a href="organizing-committee.html">COMMITTEES</a>
 
                     <ul class="dropdown-menu">
-                        <li><a href="#organizing-committee">Organizing Committee</a></li>
-                        <li><a href="#scientific-committee">Scientific Committee</a></li>
+                        <li>
+                            <a href="organizing-committee.html">Organizing Committee</a>
+                        </li>
+                        <li>
+                            <a href="scientific-committee.html">Scientific Committee</a>
+                        </li>
                     </ul>
                 </li>
 
-                <!-- SUBMISSION DROPDOWN -->
                 <li class="dropdown">
-                    <a href="#submission">Submission <span>⌄</span></a>
+                    <a href="submission.html">SUBMISSION</a>
 
                     <ul class="dropdown-menu">
-                        <li><a href="#guidelines">Guidelines &amp; Template</a></li>
-                        <li><a href="#submission">Submit Your Paper</a></li>
-                    </ul>
-                </li>
-
-                <!-- KEYNOTE SPEAKERS -->
-                <li>
-                    <a href="#keynote-speakers">Keynote Speakers</a>
-                </li>
-
-                <!-- PROGRAM DROPDOWN -->
-                <li class="dropdown">
-                    <a href="#program">Program <span>⌄</span></a>
-
-                    <ul class="dropdown-menu">
-                        <li><a href="#program">Congress Schedule</a></li>
-                        <li><a href="#scientific-sessions">Scientific Sessions</a></li>
-                        <li><a href="#special-sessions">Special Sessions</a></li>
-                    </ul>
-                </li>
-
-                <!-- REGISTRATION DROPDOWN -->
-                <li class="dropdown">
-                    <a href="#registration">Registration <span>⌄</span></a>
-
-                    <ul class="dropdown-menu">
-                        <li><a href="#registration-fees">Registration Fees</a></li>
-                        <li><a href="#registration-procedure">Registration Procedure</a></li>
+                        <li>
+                            <a href="guidelines.html">Guidelines &amp; Template</a>
+                        </li>
+                        <li>
+                            <a href="submission.html">Submit Your Paper</a>
+                        </li>
                     </ul>
                 </li>
 
                 <li>
-                    <a href="#contact">Contact</a>
+                    <a href="keynote-speakers.html">KEYNOTE SPEAKERS</a>
+                </li>
+
+                <li class="dropdown">
+                    <a href="program.html">PROGRAM</a>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="program.html">Congress Schedule</a>
+                        </li>
+                        <li>
+                            <a href="scientific-sessions.html">Scientific Sessions</a>
+                        </li>
+                        <li>
+                            <a href="special-sessions.html">Special Sessions</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="registration-fees.html">REGISTRATION</a>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="registration-fees.html">Registration Fees</a>
+                        </li>
+                        <li>
+                            <a href="registration-procedure.html">Registration Procedure</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="contact.html">CONTACT</a>
                 </li>
 
             </ul>
@@ -102,601 +117,159 @@
     </header>
 
 
-    <!-- ==================================
-         HOMEPAGE HERO
-    =================================== -->
+    <!-- ================= HOME PAGE ================= -->
 
-    <section id="home" class="hero">
+    <main>
 
-        <div class="hero-content">
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
 
-            <div class="hero-label">
-                <span class="status-dot"></span>
-                IEES 2027 | INTERNATIONAL CONGRESS
-            </div>
+            <div class="hero-content">
 
-            <h1>
-                International Congress on
-                <span>Energetic and Environmental Systems</span>
-            </h1>
-
-            <div class="hero-line"></div>
-
-            <p class="hero-description">
-                A scientific platform bringing together researchers,
-                academics, engineers and industry professionals to
-                exchange knowledge and advance innovative solutions
-                in energy and environmental systems.
-            </p>
-
-            <div class="hero-info">
-
-                <div>
-                    <span class="info-icon">▣</span>
-                    2027 · Tunisia
+                <div class="hero-label">
+                    <span class="status-dot"></span>
+                    IEES 2027 · INTERNATIONAL CONGRESS
                 </div>
 
-                <div>
-                    <span class="info-icon">⌖</span>
-                    Venue to be announced
+                <h1>
+                    International Congress on
+                    <span>Energetic and Environmental Systems</span>
+                </h1>
+
+                <div class="hero-line"></div>
+
+                <p class="hero-description">
+                    Bringing together researchers, academics, engineers,
+                    and professionals to exchange knowledge and present
+                    recent advances in energy and environmental systems.
+                </p>
+
+                <div class="hero-info">
+                    <span>2027 · Tunisia</span>
+                    <span class="info-separator">|</span>
+                    <span>Venue to be announced</span>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn btn-primary">
+                        Discover the Congress
+                    </a>
+
+                    <a href="topics.html" class="btn btn-secondary">
+                        Explore Scientific Topics
+                    </a>
                 </div>
 
             </div>
 
-            <div class="hero-buttons">
+        </section>
 
-                <a href="#about" class="btn">
-                    Discover the Congress <span>↗</span>
+
+        <!-- WELCOME SECTION -->
+        <section class="section welcome-section">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+                    <span class="section-subtitle">WELCOME TO IEES 2027</span>
+
+                    <h2>
+                        International Congress on Energetic and
+                        Environmental Systems
+                    </h2>
+                </div>
+
+                <p class="welcome-text">
+                    IEES 2027 provides an international platform for
+                    researchers, scientists, academics, and industry
+                    professionals to share their research findings,
+                    discuss emerging technologies, and explore innovative
+                    solutions in energy and environmental systems.
+                </p>
+
+                <p class="welcome-text">
+                    The congress aims to encourage scientific exchange,
+                    strengthen research collaborations, and promote
+                    sustainable approaches to current energy and
+                    environmental challenges.
+                </p>
+
+                <a href="about.html" class="text-link">
+                    Learn more about the congress
                 </a>
 
-                <a href="#topics" class="btn btn-outline">
-                    Explore Scientific Topics <span>→</span>
-                </a>
+            </div>
+
+        </section>
+
+
+        <!-- CONGRESS INFORMATION -->
+        <section class="section congress-overview">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+                    <span class="section-subtitle">IEES 2027</span>
+                    <h2>Congress Information</h2>
+                </div>
+
+                <div class="overview-grid">
+
+                    <div class="overview-card">
+                        <h3>Scientific Topics</h3>
+                        <p>
+                            Discover the main research areas and scientific
+                            themes covered by the congress.
+                        </p>
+                        <a href="topics.html">View Topics</a>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Paper Submission</h3>
+                        <p>
+                            Find information about manuscript preparation,
+                            submission guidelines, and paper submission.
+                        </p>
+                        <a href="submission.html">Submission Information</a>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Congress Program</h3>
+                        <p>
+                            Explore the scientific program, sessions,
+                            and scheduled activities.
+                        </p>
+                        <a href="program.html">View Program</a>
+                    </div>
+
+                </div>
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
+    </main>
 
 
-    <!-- ==================================
-         ABOUT THE CONGRESS
-    =================================== -->
-
-    <section id="about" class="section">
-
-        <h2>About the Congress</h2>
-
-        <p>
-            The International Congress on Energetic and Environmental
-            Systems (IEES 2027) aims to bring together researchers,
-            academics, engineers and industry professionals to discuss
-            recent advances in energy technologies, environmental
-            engineering and sustainable systems.
-
-            This section will be updated with the official congress
-            objectives, scope, organizing institution and venue.
-        </p>
-
-    </section>
-
-
-    <!-- ==================================
-         CONGRESS TOPICS
-    =================================== -->
-
-    <section id="topics" class="section">
-
-        <h2>Congress Topics</h2>
-
-        <p>
-            The congress welcomes original contributions covering
-            theoretical, experimental and applied research.
-            The following topics are proposed and can be updated.
-        </p>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Renewable Energy</h3>
-                <p>
-                    Solar, wind, geothermal, biomass and emerging
-                    renewable energy technologies.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Energy Conversion and Efficiency</h3>
-                <p>
-                    Thermal systems, energy optimization, heat pumps,
-                    power cycles and energy recovery.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Environmental Engineering</h3>
-                <p>
-                    Environmental protection, pollution control,
-                    waste management and sustainable development.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Thermal and Fluid Sciences</h3>
-                <p>
-                    Heat transfer, thermodynamics, fluid mechanics
-                    and thermal system modelling.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Hydrogen and Energy Storage</h3>
-                <p>
-                    Hydrogen production, fuel cells, batteries
-                    and energy storage technologies.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Artificial Intelligence in Energy</h3>
-                <p>
-                    Artificial intelligence, optimization,
-                    data-driven modelling and smart energy systems.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ==================================
-         IMPORTANT DATES
-    =================================== -->
-
-    <section id="dates" class="section">
-
-        <h2>Important Dates</h2>
-
-        <p>
-            The official congress calendar will be announced soon.
-            Please check this section regularly for updates.
-        </p>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Call for Papers</h3>
-                <p>Date to be announced.</p>
-            </div>
-
-            <div class="card">
-                <h3>Paper Submission Deadline</h3>
-                <p>Date to be announced.</p>
-            </div>
-
-            <div class="card">
-                <h3>Notification of Acceptance</h3>
-                <p>Date to be announced.</p>
-            </div>
-
-            <div class="card">
-                <h3>Congress Dates</h3>
-                <p>Dates to be announced.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ==================================
-         ORGANIZING COMMITTEE
-    =================================== -->
-
-    <section id="committees" class="section">
-
-        <h2>Committees</h2>
-
-        <p>
-            The congress is supported by an international team
-            of academics, researchers and professionals.
-            Official committee information will be published here.
-        </p>
-
-    </section>
-
-
-    <section id="organizing-committee" class="section">
-
-        <h2>Organizing Committee</h2>
-
-        <p>
-            The names, affiliations and responsibilities of the
-            organizing committee members will be announced soon.
-        </p>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Congress Chair</h3>
-                <p>Name and affiliation to be announced.</p>
-            </div>
-
-            <div class="card">
-                <h3>General Secretary</h3>
-                <p>Name and affiliation to be announced.</p>
-            </div>
-
-            <div class="card">
-                <h3>Organizing Members</h3>
-                <p>Committee members to be announced.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ==================================
-         SCIENTIFIC COMMITTEE
-    =================================== -->
-
-    <section id="scientific-committee" class="section">
-
-        <h2>Scientific Committee</h2>
-
-        <p>
-            The scientific committee will include national and
-            international experts responsible for the scientific
-            quality and evaluation of submitted contributions.
-            Members will be announced soon.
-        </p>
-
-    </section>
-
-
-    <!-- ==================================
-         PAPER SUBMISSION
-    =================================== -->
-
-    <section id="submission" class="section">
-
-        <h2>Paper Submission</h2>
-
-        <p>
-            Researchers are invited to submit original research
-            contributions related to the scientific topics of IEES 2027.
-            Submission instructions and the online submission platform
-            will be available here.
-        </p>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Submit Your Paper</h3>
-                <p>
-                    The submission platform link will be published
-                    when submissions officially open.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Submission Deadline</h3>
-                <p>
-                    The final submission date will be announced soon.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ==================================
-         GUIDELINES AND TEMPLATE
-    =================================== -->
-
-    <section id="guidelines" class="section">
-
-        <h2>Guidelines &amp; Template</h2>
-
-        <p>
-            Authors will find the manuscript preparation instructions,
-            formatting requirements, paper template and submission
-            conditions in this section.
-        </p>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Paper Template</h3>
-                <p>
-                    The official paper template will be available here.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Author Guidelines</h3>
-                <p>
-                    Detailed instructions for preparing and submitting
-                    manuscripts will be published here.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ==================================
-         KEYNOTE SPEAKERS
-    =================================== -->
-
-    <section id="keynote-speakers" class="section">
-
-        <h2>Keynote Speakers</h2>
-
-        <p>
-            IEES 2027 will welcome distinguished national and
-            international researchers to deliver keynote lectures
-            on recent developments in energy and environmental systems.
-            Speaker profiles will be announced soon.
-        </p>
-
-        <div class="cards">
-
-            <div class="card">
-
-                <h3>Keynote Speaker 1</h3>
-
-                <p>
-                    <strong>Name:</strong> To be announced.
-                </p>
-
-                <p>
-                    <strong>Affiliation:</strong> University or institution
-                    to be announced.
-                </p>
-
-                <p>
-                    <strong>Lecture Title:</strong> To be announced.
-                </p>
-
-                <p>
-                    <strong>Biography:</strong> Speaker biography
-                    will be added here.
-                </p>
-
-            </div>
-
-            <div class="card">
-
-                <h3>Keynote Speaker 2</h3>
-
-                <p>
-                    <strong>Name:</strong> To be announced.
-                </p>
-
-                <p>
-                    <strong>Affiliation:</strong> University or institution
-                    to be announced.
-                </p>
-
-                <p>
-                    <strong>Lecture Title:</strong> To be announced.
-                </p>
-
-                <p>
-                    <strong>Biography:</strong> Speaker biography
-                    will be added here.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ==================================
-         CONGRESS PROGRAM
-    =================================== -->
-
-    <section id="program" class="section">
-
-        <h2>Congress Program</h2>
-
-        <p>
-            The scientific and social program of IEES 2027 will be
-            published here. It will include keynote lectures,
-            technical presentations, scientific sessions and
-            networking activities.
-        </p>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Day 1</h3>
-                <p>
-                    Opening ceremony, keynote lectures and
-                    scientific sessions. Detailed schedule to follow.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Day 2</h3>
-                <p>
-                    Technical presentations, scientific discussions
-                    and special sessions. Detailed schedule to follow.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Day 3</h3>
-                <p>
-                    Scientific sessions, closing ceremony and
-                    other activities. Detailed schedule to follow.
-                </p>
-            </div>
-
-        </div>
-
-        <p>
-            <strong>Full Program:</strong>
-            The downloadable congress program (PDF) will be available
-            here once finalized.
-        </p>
-
-    </section>
-
-
-    <!-- ==================================
-         SCIENTIFIC SESSIONS
-    =================================== -->
-
-    <section id="scientific-sessions" class="section">
-
-        <h2>Scientific Sessions</h2>
-
-        <p>
-            This section will present the technical sessions,
-            presentation topics, session chairs and scheduled
-            oral and poster contributions.
-        </p>
-
-    </section>
-
-
-    <!-- ==================================
-         SPECIAL SESSIONS
-    =================================== -->
-
-    <section id="special-sessions" class="section">
-
-        <h2>Special Sessions</h2>
-
-        <p>
-            Information about proposed special sessions, their
-            organizers, themes and submission requirements
-            will be published here.
-        </p>
-
-    </section>
-
-
-    <!-- ==================================
-         REGISTRATION
-    =================================== -->
-
-    <section id="registration" class="section">
-
-        <h2>Registration</h2>
-
-        <p>
-            Registration information for authors, participants,
-            students and accompanying persons will be announced soon.
-        </p>
-
-    </section>
-
-
-    <!-- ==================================
-         REGISTRATION FEES
-    =================================== -->
-
-    <section id="registration-fees" class="section">
-
-        <h2>Registration Fees</h2>
-
-        <p>
-            The official registration fees and payment conditions
-            will be published here.
-        </p>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Academic / Researcher</h3>
-                <p>Fee to be announced.</p>
-            </div>
-
-            <div class="card">
-                <h3>Student</h3>
-                <p>Fee to be announced.</p>
-            </div>
-
-            <div class="card">
-                <h3>Industry Participant</h3>
-                <p>Fee to be announced.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ==================================
-         REGISTRATION PROCEDURE
-    =================================== -->
-
-    <section id="registration-procedure" class="section">
-
-        <h2>Registration Procedure</h2>
-
-        <p>
-            Detailed instructions regarding registration,
-            payment methods, required documents and confirmation
-            will be provided here.
-        </p>
-
-    </section>
-
-
-    <!-- ==================================
-         CONTACT
-    =================================== -->
-
-    <section id="contact" class="section">
-
-        <h2>Contact the Organizing Committee</h2>
-
-        <p>
-            For questions about paper submission, registration,
-            participation or the congress program, please contact
-            the IEES 2027 organizing committee.
-        </p>
-
-        <p>
-            <strong>Email:</strong> Official congress email to be added.
-        </p>
-
-        <p>
-            <strong>Location:</strong> Tunisia.
-        </p>
-
-    </section>
-
-
-    <!-- ==================================
-         FOOTER
-    =================================== -->
+    <!-- ================= FOOTER ================= -->
 
     <footer>
+        <div class="footer-content">
 
-        <p>
-            &copy; 2027 International Congress on Energetic and
-            Environmental Systems (IEES 2027).
-            All rights reserved.
-        </p>
+            <p>
+                © 2027 IEES – International Congress on Energetic
+                and Environmental Systems
+            </p>
 
+            <p>
+                All rights reserved.
+            </p>
+
+        </div>
     </footer>
 
 
-    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
-
 </html>
