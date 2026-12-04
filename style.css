@@ -11,6 +11,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 110px;
 }
 
 body {
@@ -22,14 +23,16 @@ body {
 
 
 /* ==========================================
-   2. NAVIGATION BAR
+   2. HEADER AND NAVIGATION
 ========================================== */
 
 header {
     width: 100%;
     background-color: #ffffff;
-    padding: 10px 7%;
+    padding: 8px 4%;
     border-bottom: 1px solid #eeeeee;
+    position: relative;
+    z-index: 1000;
 }
 
 .navbar {
@@ -38,6 +41,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 25px;
 }
 
 /* LOGO */
@@ -51,47 +55,132 @@ header {
 }
 
 .navbar .logo img {
-    height: 90px;
+    height: 85px;
     width: auto;
-    max-width: 230px;
+    max-width: 210px;
     object-fit: contain;
     display: block;
     border: none;
 }
 
-/* NAVIGATION MENU */
+/* MAIN NAVIGATION */
 
 .nav-links {
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    gap: 25px;
+    gap: 17px;
     list-style: none;
     margin: 0;
     padding: 0;
 }
 
-.nav-links li {
+.nav-links > li {
+    position: relative;
     display: block;
 }
 
-.nav-links li a,
-.nav-links li a:link,
-.nav-links li a:visited,
-.nav-links li a:active {
-    color: #000000 !important;
-    background: transparent !important;
-    text-decoration: none !important;
+.nav-links > li > a,
+.nav-links > li > a:link,
+.nav-links > li > a:visited {
+    color: #000000;
+    background: transparent;
+    text-decoration: none;
     font-family: Arial, sans-serif;
-    font-size: 16px;
-    font-weight: 600;
-    display: inline-block;
-    padding: 5px 0;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    padding: 12px 0;
     transition: color 0.3s ease;
 }
 
-.nav-links li a:hover {
-    color: #20a66b !important;
+.nav-links > li > a:hover,
+.nav-links > li:hover > a {
+    color: #20a66b;
+}
+
+/* DROPDOWN ARROW */
+
+.dropdown > a span {
+    font-size: 15px;
+    color: #20a66b;
+    transition: transform 0.3s ease;
+}
+
+.dropdown:hover > a span,
+.dropdown.open > a span {
+    transform: rotate(180deg);
+}
+
+/* DROPDOWN MENU */
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 230px;
+    list-style: none;
+    padding: 9px 0;
+    margin: 0;
+
+    background-color: #ffffff;
+    border-top: 3px solid #20a66b;
+    border-radius: 0 0 6px 6px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+
+    transition: all 0.25s ease;
+    z-index: 1001;
+}
+
+/* SHOW DROPDOWN ON HOVER OR CLICK */
+
+.dropdown:hover > .dropdown-menu,
+.dropdown:focus-within > .dropdown-menu,
+.dropdown.open > .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* DROPDOWN LINKS */
+
+.dropdown-menu li {
+    display: block;
+    width: 100%;
+}
+
+.nav-links .dropdown-menu li a {
+    display: block;
+    width: 100%;
+    padding: 10px 18px;
+
+    color: #263445;
+    background: #ffffff;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: none;
+
+    text-decoration: none;
+    white-space: normal;
+
+    transition: all 0.2s ease;
+}
+
+.nav-links .dropdown-menu li a:hover {
+    color: #168b58;
+    background-color: #f0faf5;
+    padding-left: 24px;
 }
 
 
@@ -102,18 +191,16 @@ header {
 .hero {
     min-height: 680px;
 
-    /* BACKGROUND IMAGE */
+    background:
+        linear-gradient(
+            rgba(15, 27, 39, 0.65),
+            rgba(15, 27, 39, 0.70)
+        ),
+        url("images/hero-background.jpg");
 
-   background:
-    linear-gradient(
-        rgba(15, 27, 39, 0.65),
-        rgba(15, 27, 39, 0.70)
-    ),
-    url("images/hero-background.jpg");
-
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
     display: flex;
     align-items: center;
@@ -157,8 +244,6 @@ background-repeat: no-repeat;
     letter-spacing: 2px;
 }
 
-/* STATUS DOT */
-
 .status-dot {
     width: 9px;
     height: 9px;
@@ -184,7 +269,6 @@ background-repeat: no-repeat;
 
 .hero h1 span {
     display: block;
-
     margin-top: 10px;
 
     font-size: 1em;
@@ -210,7 +294,6 @@ background-repeat: no-repeat;
 .hero-line {
     width: 75px;
     height: 4px;
-
     margin: 28px auto;
 
     background: linear-gradient(
@@ -229,7 +312,6 @@ background-repeat: no-repeat;
 
 .hero-description {
     max-width: 850px;
-
     margin: 0 auto 35px;
 
     color: #e0e6ed;
@@ -315,7 +397,6 @@ background-repeat: no-repeat;
 .btn-outline {
     background: rgba(255, 255, 255, 0.08);
     color: #ffffff;
-
     border: 1px solid rgba(255, 255, 255, 0.45);
 }
 
@@ -333,6 +414,7 @@ background-repeat: no-repeat;
 .section {
     padding: 75px 10%;
     text-align: center;
+    scroll-margin-top: 100px;
 }
 
 .section h2 {
@@ -343,13 +425,13 @@ background-repeat: no-repeat;
 
 .section > p {
     max-width: 900px;
-    margin: auto;
+    margin: 0 auto 15px;
     font-size: 17px;
 }
 
 
 /* ==========================================
-   11. TOPIC CARDS
+   11. CONTENT CARDS
 ========================================== */
 
 .cards {
@@ -373,11 +455,22 @@ background-repeat: no-repeat;
     border-bottom: 4px solid #20a66b;
 
     text-align: left;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
 }
 
 .card h3 {
     color: #168b58;
     margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 8px;
 }
 
 
@@ -395,7 +488,36 @@ footer {
 
 
 /* ==========================================
-   13. TABLET AND MOBILE RESPONSIVENESS
+   13. TABLET RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1100px) {
+
+    header {
+        padding: 10px 3%;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .navbar .logo img {
+        height: 75px;
+        max-width: 175px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links > li > a {
+        font-size: 12px;
+    }
+}
+
+
+/* ==========================================
+   14. MOBILE NAVIGATION
 ========================================== */
 
 @media (max-width: 768px) {
@@ -406,7 +528,7 @@ footer {
 
     .navbar {
         flex-direction: column;
-        gap: 15px;
+        gap: 12px;
     }
 
     .navbar .logo img {
@@ -415,13 +537,53 @@ footer {
     }
 
     .nav-links {
+        width: 100%;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 12px;
+        gap: 5px 18px;
     }
 
-    .nav-links li a {
-        font-size: 14px;
+    .nav-links > li > a {
+        font-size: 13px;
+        padding: 8px 0;
+    }
+
+    /* MOBILE DROPDOWN */
+
+    .dropdown-menu {
+        position: static;
+        display: none;
+
+        min-width: 190px;
+        width: 100%;
+
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+
+        box-shadow: none;
+        border-top: 2px solid #20a66b;
+        border-radius: 0 0 5px 5px;
+
+        margin-top: 3px;
+    }
+
+    .dropdown:hover > .dropdown-menu,
+    .dropdown:focus-within > .dropdown-menu {
+        display: none;
+    }
+
+    .dropdown.open > .dropdown-menu {
+        display: block;
+    }
+
+    .dropdown.open > a {
+        color: #20a66b;
+    }
+
+    .nav-links .dropdown-menu li a {
+        font-size: 13px;
+        padding: 9px 14px;
     }
 
     .hero {
@@ -433,10 +595,6 @@ footer {
     .hero h1 {
         font-size: 34px;
         line-height: 1.3;
-    }
-
-    .hero h1 span {
-        font-size: 1em;
     }
 
     .hero-description {
@@ -475,17 +633,17 @@ footer {
 
 
 /* ==========================================
-   14. SMALL MOBILE SCREENS
+   15. SMALL MOBILE SCREENS
 ========================================== */
 
 @media (max-width: 400px) {
 
     .nav-links {
-        gap: 10px;
+        gap: 5px 12px;
     }
 
-    .nav-links li a {
-        font-size: 13px;
+    .nav-links > li > a {
+        font-size: 12px;
     }
 
     .hero {
