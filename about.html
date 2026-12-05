@@ -1,1 +1,504 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About the Congress | IEES 2027</title>
+
+    <meta name="description" content="Discover the Fifth International Congress on Energetic and Environmental Systems (IEES 2027), its objectives and scientific scope.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* ABOUT PAGE - SPECIFIC STYLES */
+
+        .about-page {
+            background: #f5f7fa;
+            color: #263445;
+        }
+
+        .about-hero {
+            background: linear-gradient(120deg, #102b46, #1d496c);
+            color: white;
+            padding: 85px 20px;
+            text-align: center;
+        }
+
+        .about-hero .eyebrow {
+            color: #b9d4e8;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .about-hero h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            margin: 0 0 18px;
+            color: white;
+        }
+
+        .about-hero p {
+            max-width: 780px;
+            margin: auto;
+            font-size: 17px;
+            line-height: 1.8;
+            color: #e1ebf3;
+        }
+
+        .about-container {
+            max-width: 1120px;
+            margin: auto;
+            padding: 65px 25px;
+        }
+
+        .about-section {
+            margin-bottom: 55px;
+        }
+
+        .about-section h2 {
+            color: #173b5b;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .about-section p {
+            font-size: 16px;
+            line-height: 1.9;
+            color: #526174;
+            margin-bottom: 15px;
+        }
+
+        .about-highlight {
+            background: white;
+            border-left: 4px solid #315f83;
+            padding: 28px 30px;
+            margin: 30px 0;
+            border-radius: 5px;
+            box-shadow: 0 5px 20px rgba(20, 45, 70, 0.05);
+        }
+
+        .about-highlight p {
+            margin: 0;
+            font-size: 17px;
+        }
+
+        .objectives-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            margin-top: 28px;
+        }
+
+        .objective-card {
+            background: white;
+            padding: 28px 24px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(20, 45, 70, 0.06);
+            border-top: 3px solid #315f83;
+        }
+
+        .objective-card h3 {
+            color: #173b5b;
+            font-size: 19px;
+            margin: 0 0 12px;
+        }
+
+        .objective-card p {
+            font-size: 15px;
+            margin: 0;
+        }
+
+        .scope-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin-top: 25px;
+        }
+
+        .scope-item {
+            background: white;
+            padding: 17px 20px;
+            border-radius: 6px;
+            border: 1px solid #e3eaf0;
+            color: #344b61;
+            font-weight: 500;
+        }
+
+        .scope-item::before {
+            content: "●";
+            color: #315f83;
+            margin-right: 12px;
+            font-size: 12px;
+        }
+
+        .about-closing {
+            background: #e9f0f6;
+            border-radius: 8px;
+            padding: 32px;
+            text-align: center;
+        }
+
+        .about-closing h2 {
+            color: #173b5b;
+            margin-top: 0;
+        }
+
+        @media (max-width: 768px) {
+            .about-hero {
+                padding: 60px 20px;
+            }
+
+            .objectives-grid,
+            .scope-list {
+                grid-template-columns: 1fr;
+            }
+
+            .about-container {
+                padding: 45px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <img src="./IEES%20LOGO.png" alt="IEES Congress Logo">
+            </a>
+
+            <nav class="main-navigation">
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="about.html" class="active">About</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">About the Congress</a></li>
+                            <li><a href="topics.html">Congress Topics</a></li>
+                            <li><a href="important-dates.html">Important Dates</a></li>
+                            <li><a href="venue.html">Venue and Location</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="committees.html">Committees</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="organizing-committee.html">Organizing Committee</a></li>
+                            <li><a href="scientific-committee.html">Scientific Committee</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="submission.html">Submission</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="call-for-papers.html">Call for Papers</a></li>
+                            <li><a href="guidelines.html">Submission Guidelines</a></li>
+                            <li><a href="template.html">Paper Template</a></li>
+                            <li><a href="submission.html">Submit Your Paper</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications.html">Publications</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="proceedings.html">Conference Proceedings</a></li>
+                            <li><a href="journals.html">Partner Journals</a></li>
+                            <li><a href="special-issues.html">Special Issues</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="keynote-speakers.html">Keynote Speakers</a>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="program.html">Program</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="program.html">Congress Schedule</a></li>
+                            <li><a href="scientific-sessions.html">Scientific Sessions</a></li>
+                            <li><a href="special-sessions.html">Special Sessions</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="registration.html">Registration</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="registration-fees.html">Registration Fees</a></li>
+                            <li><a href="registration-procedure.html">Registration Procedure</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <a href="submission.html" class="header-button">Submit Your Paper</a>
+
+        </div>
+    </header>
+
+
+    <!-- ABOUT HERO -->
+    <main class="about-page">
+
+        <section class="about-hero">
+            <div class="eyebrow">Fifth Edition | IEES 2027</div>
+
+            <h1>About the Congress</h1>
+
+            <p>
+                International Congress on Energetic and Environmental Systems
+            </p>
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <div class="about-container">
+
+            <section class="about-section">
+                <h2>Welcome to IEES 2027</h2>
+
+                <p>
+                    The Fifth International Congress on Energetic and
+                    Environmental Systems (IEES 2027) aims to provide an
+                    international scientific platform for researchers,
+                    academics, engineers and professionals working in the
+                    fields of energy, environmental engineering and
+                    sustainable technological development.
+                </p>
+
+                <p>
+                    The Congress seeks to encourage scientific exchange,
+                    promote interdisciplinary collaboration and highlight
+                    recent advances in technologies and approaches that
+                    contribute to more efficient, resilient and sustainable
+                    energy and environmental systems.
+                </p>
+
+                <div class="about-highlight">
+                    <p>
+                        IEES 2027 brings together scientific research,
+                        technological innovation and practical perspectives
+                        to address current and emerging challenges in energy
+                        and environmental systems.
+                    </p>
+                </div>
+            </section>
+
+
+            <!-- BACKGROUND -->
+            <section class="about-section">
+                <h2>Background and Motivation</h2>
+
+                <p>
+                    The transition towards sustainable energy and
+                    environmentally responsible development represents one
+                    of the major challenges of our time. Increasing energy
+                    demand, climate change, resource management and
+                    environmental protection require innovative solutions
+                    supported by scientific research and technological
+                    progress.
+                </p>
+
+                <p>
+                    In this context, IEES 2027 provides an opportunity to
+                    discuss emerging developments, exchange research
+                    findings and explore solutions across a broad range of
+                    scientific and engineering disciplines.
+                </p>
+            </section>
+
+
+            <!-- OBJECTIVES -->
+            <section class="about-section">
+                <h2>Objectives of the Congress</h2>
+
+                <p>
+                    IEES 2027 is designed to support knowledge exchange and
+                    strengthen cooperation between the scientific community
+                    and industry. Its main objectives include:
+                </p>
+
+                <div class="objectives-grid">
+
+                    <div class="objective-card">
+                        <h3>Scientific Exchange</h3>
+                        <p>
+                            Provide a platform for presenting recent
+                            scientific findings, innovative methodologies
+                            and advances in energy and environmental
+                            research.
+                        </p>
+                    </div>
+
+                    <div class="objective-card">
+                        <h3>Interdisciplinary Collaboration</h3>
+                        <p>
+                            Encourage cooperation between researchers,
+                            universities, research institutions and
+                            industrial stakeholders.
+                        </p>
+                    </div>
+
+                    <div class="objective-card">
+                        <h3>Sustainable Innovation</h3>
+                        <p>
+                            Promote discussions on emerging technologies
+                            and solutions for efficient resource use,
+                            environmental protection and sustainable
+                            development.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- SCIENTIFIC SCOPE -->
+            <section class="about-section">
+                <h2>Scientific Scope</h2>
+
+                <p>
+                    The Congress addresses a wide range of topics related
+                    to energy systems, environmental technologies,
+                    engineering applications and sustainable development.
+                    Its scientific programme is organized around several
+                    complementary research areas.
+                </p>
+
+                <div class="scope-list">
+                    <div class="scope-item">
+                        Renewable Energy and Sustainable Development
+                    </div>
+
+                    <div class="scope-item">
+                        Hydrogen Energy and Fuel Cell Technologies
+                    </div>
+
+                    <div class="scope-item">
+                        Smart Energy Systems and Energy Management
+                    </div>
+
+                    <div class="scope-item">
+                        Artificial Intelligence and Digital Technologies
+                    </div>
+
+                    <div class="scope-item">
+                        Advanced Materials and Nanotechnology
+                    </div>
+
+                    <div class="scope-item">
+                        Magnetic Materials and Applications
+                    </div>
+
+                    <div class="scope-item">
+                        Fluid Mechanics and Thermal Engineering
+                    </div>
+
+                    <div class="scope-item">
+                        Biomass and Bioenergy
+                    </div>
+
+                    <div class="scope-item">
+                        Water Resources and Circular Economy
+                    </div>
+                </div>
+
+                <p style="margin-top: 22px;">
+                    Further details about the scientific themes and research
+                    areas are available on the
+                    <a href="topics.html">Congress Topics</a> page.
+                </p>
+            </section>
+
+
+            <!-- PARTICIPANTS -->
+            <section class="about-section">
+                <h2>Who Should Participate?</h2>
+
+                <p>
+                    IEES 2027 welcomes contributions and participation from
+                    a broad scientific and professional community, including:
+                </p>
+
+                <ul style="line-height: 2; color: #526174;">
+                    <li>University professors and academic researchers</li>
+                    <li>PhD students and early-career researchers</li>
+                    <li>Engineers and energy professionals</li>
+                    <li>Research centres and scientific institutions</li>
+                    <li>Industrial stakeholders and technology developers</li>
+                    <li>Public organizations and environmental specialists</li>
+                </ul>
+            </section>
+
+
+            <!-- EXPECTED OUTCOMES -->
+            <section class="about-section">
+                <h2>Expected Outcomes</h2>
+
+                <p>
+                    Through scientific presentations, technical discussions
+                    and networking opportunities, the Congress aims to
+                    facilitate the exchange of knowledge, establish new
+                    research connections and identify opportunities for
+                    future collaboration.
+                </p>
+
+                <p>
+                    IEES 2027 also seeks to contribute to the dissemination
+                    of scientific knowledge and to discussions on future
+                    directions in sustainable energy and environmental
+                    systems.
+                </p>
+            </section>
+
+
+            <!-- CLOSING -->
+            <section class="about-closing">
+                <h2>Join the Scientific Exchange</h2>
+
+                <p>
+                    Be part of IEES 2027 and contribute to discussions
+                    shaping the future of energy and environmental systems.
+                </p>
+
+                <a href="topics.html" class="header-button"
+                   style="display: inline-block; margin-top: 15px;">
+                    Explore Congress Topics
+                </a>
+            </section>
+
+        </div>
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>
+                © 2027 International Congress on Energetic and
+                Environmental Systems (IEES 2027).
+                All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
