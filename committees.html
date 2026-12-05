@@ -1,0 +1,650 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Congress Committees | IEES 2027</title>
+
+    <meta name="description" content="Meet the organizing and scientific committees of the Fifth International Congress on Energetic and Environmental Systems, IEES 2027.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* =================================
+           IEES 2027 - COMMITTEES PAGE
+        ================================= */
+
+        .committees-page {
+            background: #f5f7fa;
+            color: #34465a;
+            min-height: 100vh;
+        }
+
+        .committees-hero {
+            background: linear-gradient(120deg, #102b46, #244f70);
+            color: white;
+            padding: 85px 20px;
+            text-align: center;
+        }
+
+        .committees-hero .eyebrow {
+            color: #bfd5e7;
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+
+        .committees-hero h1 {
+            color: white;
+            font-size: clamp(34px, 5vw, 48px);
+            margin: 0 0 18px;
+        }
+
+        .committees-hero p {
+            max-width: 750px;
+            margin: auto;
+            color: #e0eaf2;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .committees-container {
+            max-width: 1120px;
+            margin: auto;
+            padding: 55px 25px 75px;
+        }
+
+        .committee-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+
+        .committee-intro h2 {
+            color: #173b5b;
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .committee-intro p {
+            line-height: 1.8;
+            color: #647386;
+        }
+
+        /* SECTION NAVIGATION */
+
+        .committee-navigation {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 65px;
+        }
+
+        .committee-nav-card {
+            background: white;
+            border: 1px solid #e0e8ef;
+            border-radius: 9px;
+            padding: 27px;
+            text-decoration: none;
+            color: #173b5b;
+            transition: 0.25s ease;
+            box-shadow: 0 5px 20px rgba(20,45,70,0.04);
+        }
+
+        .committee-nav-card:hover {
+            transform: translateY(-4px);
+            border-color: #315f83;
+            box-shadow: 0 10px 25px rgba(20,45,70,0.09);
+        }
+
+        .committee-nav-card .number {
+            color: #6486a2;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .committee-nav-card h3 {
+            font-size: 21px;
+            margin: 13px 0 9px;
+            color: #173b5b;
+        }
+
+        .committee-nav-card p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #647386;
+            margin: 0 0 15px;
+        }
+
+        .committee-nav-card span {
+            color: #315f83;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* COMMITTEE SECTIONS */
+
+        .committee-section {
+            scroll-margin-top: 30px;
+            margin-bottom: 65px;
+        }
+
+        .committee-section-header {
+            border-bottom: 2px solid #dce5ed;
+            padding-bottom: 18px;
+            margin-bottom: 28px;
+        }
+
+        .committee-section-header .section-label {
+            color: #6687a2;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .committee-section-header h2 {
+            color: #173b5b;
+            font-size: 30px;
+            margin: 9px 0;
+        }
+
+        .committee-section-header p {
+            color: #647386;
+            line-height: 1.7;
+            max-width: 800px;
+        }
+
+        /* ROLE CARDS */
+
+        .committee-roles {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 30px;
+        }
+
+        .committee-role {
+            background: white;
+            padding: 25px 20px;
+            border-radius: 8px;
+            border: 1px solid #e4eaf0;
+            border-top: 3px solid #315f83;
+            box-shadow: 0 5px 18px rgba(20,45,70,0.04);
+        }
+
+        .committee-role .role-label {
+            display: block;
+            color: #6486a2;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .committee-role h3 {
+            color: #173b5b;
+            font-size: 19px;
+            margin: 0 0 10px;
+        }
+
+        .committee-role p {
+            color: #647386;
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* MEMBERS AREA */
+
+        .committee-members {
+            background: white;
+            border: 1px solid #e4eaf0;
+            border-radius: 9px;
+            padding: 30px;
+        }
+
+        .committee-members h3 {
+            color: #173b5b;
+            font-size: 21px;
+            margin: 0 0 12px;
+        }
+
+        .committee-members p {
+            color: #647386;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .members-placeholder {
+            background: #f3f6f9;
+            border: 1px dashed #aebdca;
+            border-radius: 7px;
+            padding: 22px;
+            color: #647386;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        /* FINAL MESSAGE */
+
+        .committee-note {
+            background: #eaf0f5;
+            border-radius: 9px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .committee-note h2 {
+            color: #173b5b;
+            margin: 0 0 12px;
+        }
+
+        .committee-note p {
+            color: #647386;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .committees-hero {
+                padding: 60px 20px;
+            }
+
+            .committee-navigation {
+                grid-template-columns: 1fr;
+            }
+
+            .committee-roles {
+                grid-template-columns: 1fr;
+            }
+
+            .committees-container {
+                padding: 40px 18px 55px;
+            }
+
+            .committee-members {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <img src="./IEES%20LOGO.png" alt="IEES Congress Logo">
+            </a>
+
+            <nav class="main-navigation">
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="about.html">About</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">About the Congress</a></li>
+                            <li><a href="topics.html">Congress Topics</a></li>
+                            <li><a href="important-dates.html">Important Dates</a></li>
+                            <li><a href="venue.html">Venue and Location</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="committees.html" class="active">Committees</a>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="submission.html">Submission</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="call-for-papers.html">Call for Papers</a></li>
+                            <li><a href="guidelines.html">Submission Guidelines</a></li>
+                            <li><a href="template.html">Paper Template</a></li>
+                            <li><a href="submission.html">Submit Your Paper</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications.html">Publications</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="proceedings.html">Conference Proceedings</a></li>
+                            <li><a href="journals.html">Partner Journals</a></li>
+                            <li><a href="special-issues.html">Special Issues</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="keynote-speakers.html">Keynote Speakers</a>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="program.html">Program</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="program.html">Congress Schedule</a></li>
+                            <li><a href="scientific-sessions.html">Scientific Sessions</a></li>
+                            <li><a href="special-sessions.html">Special Sessions</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="registration.html">Registration</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="registration-fees.html">Registration Fees</a></li>
+                            <li><a href="registration-procedure.html">Registration Procedure</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <a href="submission.html" class="header-button">
+                Submit Your Paper
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="committees-page">
+
+        <!-- HERO -->
+        <section class="committees-hero">
+
+            <div class="eyebrow">
+                Fifth Edition · IEES 2027
+            </div>
+
+            <h1>Congress Committees</h1>
+
+            <p>
+                Meet the academic and organizational teams contributing
+                to the preparation and success of the International Congress
+                on Energetic and Environmental Systems.
+            </p>
+
+        </section>
+
+
+        <div class="committees-container">
+
+            <!-- INTRODUCTION -->
+            <section class="committee-intro">
+
+                <h2>People Behind IEES 2027</h2>
+
+                <p>
+                    The Congress brings together an organizing team and
+                    a scientific community whose complementary expertise
+                    supports the planning, coordination and academic
+                    quality of the event.
+                </p>
+
+            </section>
+
+
+            <!-- SECTION LINKS -->
+            <nav class="committee-navigation">
+
+                <a href="#organizing" class="committee-nav-card">
+
+                    <div class="number">01 / ORGANIZATION</div>
+
+                    <h3>Organizing Committee</h3>
+
+                    <p>
+                        Supporting the preparation, coordination and
+                        implementation of the Congress activities.
+                    </p>
+
+                    <span>Explore the committee ↓</span>
+
+                </a>
+
+
+                <a href="#scientific" class="committee-nav-card">
+
+                    <div class="number">02 / SCIENTIFIC EXPERTISE</div>
+
+                    <h3>Scientific Committee</h3>
+
+                    <p>
+                        Contributing to the scientific programme,
+                        academic evaluation and research quality.
+                    </p>
+
+                    <span>Explore the committee ↓</span>
+
+                </a>
+
+            </nav>
+
+
+            <!-- ORGANIZING COMMITTEE -->
+            <section class="committee-section" id="organizing">
+
+                <div class="committee-section-header">
+
+                    <div class="section-label">
+                        Committee 01
+                    </div>
+
+                    <h2>Organizing Committee</h2>
+
+                    <p>
+                        The Organizing Committee coordinates the
+                        administrative, logistical and practical aspects
+                        of IEES 2027, helping ensure the effective
+                        preparation and implementation of the Congress.
+                    </p>
+
+                </div>
+
+
+                <div class="committee-roles">
+
+                    <article class="committee-role">
+
+                        <span class="role-label">Leadership</span>
+
+                        <h3>General Chair</h3>
+
+                        <p>
+                            Name and affiliation to be announced.
+                        </p>
+
+                    </article>
+
+
+                    <article class="committee-role">
+
+                        <span class="role-label">Coordination</span>
+
+                        <h3>Co-Chairs</h3>
+
+                        <p>
+                            Names and affiliations to be announced.
+                        </p>
+
+                    </article>
+
+
+                    <article class="committee-role">
+
+                        <span class="role-label">Organization</span>
+
+                        <h3>Committee Members</h3>
+
+                        <p>
+                            The organizing team members will be announced.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="committee-members">
+
+                    <h3>Organizing Committee Members</h3>
+
+                    <p>
+                        The complete list of members and their
+                        institutional affiliations will be published
+                        following official confirmation.
+                    </p>
+
+                    <div class="members-placeholder">
+                        Organizing Committee members
+                        <br>
+                        To be announced
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- SCIENTIFIC COMMITTEE -->
+            <section class="committee-section" id="scientific">
+
+                <div class="committee-section-header">
+
+                    <div class="section-label">
+                        Committee 02
+                    </div>
+
+                    <h2>Scientific Committee</h2>
+
+                    <p>
+                        The Scientific Committee contributes to the
+                        academic quality of the Congress through its
+                        scientific expertise, evaluation of submitted
+                        contributions and guidance on the scientific
+                        programme.
+                    </p>
+
+                </div>
+
+
+                <div class="committee-roles">
+
+                    <article class="committee-role">
+
+                        <span class="role-label">Leadership</span>
+
+                        <h3>Scientific Chair</h3>
+
+                        <p>
+                            Name and affiliation to be announced.
+                        </p>
+
+                    </article>
+
+
+                    <article class="committee-role">
+
+                        <span class="role-label">Coordination</span>
+
+                        <h3>Scientific Co-Chairs</h3>
+
+                        <p>
+                            Names and affiliations to be announced.
+                        </p>
+
+                    </article>
+
+
+                    <article class="committee-role">
+
+                        <span class="role-label">Scientific Expertise</span>
+
+                        <h3>Committee Members</h3>
+
+                        <p>
+                            Researchers and academic experts from
+                            relevant scientific disciplines.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="committee-members">
+
+                    <h3>Scientific Committee Members</h3>
+
+                    <p>
+                        The Scientific Committee will bring together
+                        experts in energy, environmental systems,
+                        engineering and related research fields.
+                        The confirmed list will be published here.
+                    </p>
+
+                    <div class="members-placeholder">
+                        Scientific Committee members
+                        <br>
+                        To be announced
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CLOSING -->
+            <section class="committee-note">
+
+                <h2>Contributing to Scientific Excellence</h2>
+
+                <p>
+                    IEES 2027 acknowledges the contribution of its
+                    academic and organizational committees in promoting
+                    scientific exchange, collaboration and innovation
+                    in energy and environmental systems.
+                </p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <p>
+                © 2027 International Congress on Energetic and
+                Environmental Systems (IEES 2027).
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
