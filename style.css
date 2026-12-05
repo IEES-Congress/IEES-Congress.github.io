@@ -254,7 +254,7 @@ header {
             rgba(7, 20, 35, 0.70) 50%,
             rgba(7, 20, 35, 0.82) 100%
         ),
-        url("./images/hero-background.jpg.png");
+       url("./hero-background.jpg.png");
 
     background-size: cover;
     background-position: center;
