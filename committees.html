@@ -1,276 +1,199 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Congress Committees | IEES 2027</title>
+    <title>Committees | IEES 2027</title>
 
-    <meta name="description" content="Meet the organizing and scientific committees of the Fifth International Congress on Energetic and Environmental Systems, IEES 2027.">
+    <meta name="description" content="Meet the Organizing, Scientific and Reviewers Committees of the Fifth International Congress on Energetic and Environmental Systems – IEES 2027.">
 
     <link rel="stylesheet" href="style.css">
 
     <style>
-        /* =================================
-           IEES 2027 - COMMITTEES PAGE
-        ================================= */
-
-        .committees-page {
-            background: #f5f7fa;
-            color: #34465a;
-            min-height: 100vh;
-        }
+        /* ==========================================
+           COMMITTEES PAGE
+        ========================================== */
 
         .committees-hero {
-            background: linear-gradient(120deg, #102b46, #244f70);
-            color: white;
-            padding: 85px 20px;
+            background: linear-gradient(110deg, rgba(7, 25, 45, 0.94), rgba(15, 55, 85, 0.88));
+            color: #ffffff;
             text-align: center;
-        }
-
-        .committees-hero .eyebrow {
-            color: #bfd5e7;
-            font-size: 13px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 18px;
-            font-weight: 600;
+            padding: 85px 20px;
         }
 
         .committees-hero h1 {
-            color: white;
-            font-size: clamp(34px, 5vw, 48px);
-            margin: 0 0 18px;
+            font-size: 42px;
+            margin-bottom: 15px;
+            font-weight: 700;
         }
 
         .committees-hero p {
-            max-width: 750px;
+            max-width: 850px;
             margin: auto;
-            color: #e0eaf2;
-            line-height: 1.8;
             font-size: 17px;
+            line-height: 1.8;
+            color: #e1eaf2;
         }
 
         .committees-container {
-            max-width: 1120px;
+            max-width: 1180px;
             margin: auto;
-            padding: 55px 25px 75px;
+            padding: 65px 25px;
         }
-
-        .committee-intro {
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto 40px;
-        }
-
-        .committee-intro h2 {
-            color: #173b5b;
-            font-size: 28px;
-            margin-bottom: 14px;
-        }
-
-        .committee-intro p {
-            line-height: 1.8;
-            color: #647386;
-        }
-
-        /* SECTION NAVIGATION */
-
-        .committee-navigation {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-            margin-bottom: 65px;
-        }
-
-        .committee-nav-card {
-            background: white;
-            border: 1px solid #e0e8ef;
-            border-radius: 9px;
-            padding: 27px;
-            text-decoration: none;
-            color: #173b5b;
-            transition: 0.25s ease;
-            box-shadow: 0 5px 20px rgba(20,45,70,0.04);
-        }
-
-        .committee-nav-card:hover {
-            transform: translateY(-4px);
-            border-color: #315f83;
-            box-shadow: 0 10px 25px rgba(20,45,70,0.09);
-        }
-
-        .committee-nav-card .number {
-            color: #6486a2;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 2px;
-        }
-
-        .committee-nav-card h3 {
-            font-size: 21px;
-            margin: 13px 0 9px;
-            color: #173b5b;
-        }
-
-        .committee-nav-card p {
-            font-size: 14px;
-            line-height: 1.7;
-            color: #647386;
-            margin: 0 0 15px;
-        }
-
-        .committee-nav-card span {
-            color: #315f83;
-            font-size: 14px;
-            font-weight: 600;
-        }
-
-        /* COMMITTEE SECTIONS */
 
         .committee-section {
+            margin-bottom: 75px;
             scroll-margin-top: 30px;
-            margin-bottom: 65px;
         }
 
         .committee-section-header {
-            border-bottom: 2px solid #dce5ed;
-            padding-bottom: 18px;
-            margin-bottom: 28px;
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto 40px;
         }
 
-        .committee-section-header .section-label {
-            color: #6687a2;
-            font-size: 12px;
+        .section-label {
+            color: #b28b48;
+            font-size: 13px;
             font-weight: 700;
+            text-transform: uppercase;
             letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        .committee-section-header h2 {
-            color: #173b5b;
-            font-size: 30px;
-            margin: 9px 0;
-        }
-
-        .committee-section-header p {
-            color: #647386;
-            line-height: 1.7;
-            max-width: 800px;
-        }
-
-        /* ROLE CARDS */
-
-        .committee-roles {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 18px;
-            margin-bottom: 30px;
-        }
-
-        .committee-role {
-            background: white;
-            padding: 25px 20px;
-            border-radius: 8px;
-            border: 1px solid #e4eaf0;
-            border-top: 3px solid #315f83;
-            box-shadow: 0 5px 18px rgba(20,45,70,0.04);
-        }
-
-        .committee-role .role-label {
-            display: block;
-            color: #6486a2;
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            font-weight: 700;
             margin-bottom: 12px;
         }
 
-        .committee-role h3 {
-            color: #173b5b;
-            font-size: 19px;
-            margin: 0 0 10px;
+        .committee-section-header h2 {
+            color: #102d49;
+            font-size: 32px;
+            margin-bottom: 18px;
         }
 
-        .committee-role p {
-            color: #647386;
+        .committee-section-header p {
+            color: #5d6b78;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .committee-members-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .committee-member {
+            background: #ffffff;
+            border: 1px solid #e5eaf0;
+            border-radius: 10px;
+            padding: 28px 24px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(15, 40, 65, 0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .committee-member:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 28px rgba(15, 40, 65, 0.11);
+        }
+
+        .member-initial {
+            width: 65px;
+            height: 65px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            background: #102d49;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .committee-member h3 {
+            color: #102d49;
+            font-size: 18px;
+            margin-bottom: 9px;
+        }
+
+        .member-role {
+            display: inline-block;
+            color: #a47b37;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 13px;
+        }
+
+        .committee-member p {
+            color: #657381;
             font-size: 14px;
             line-height: 1.7;
-            margin: 0;
+            margin: 4px 0;
         }
 
-        /* MEMBERS AREA */
-
-        .committee-members {
-            background: white;
-            border: 1px solid #e4eaf0;
-            border-radius: 9px;
-            padding: 30px;
+        .member-country {
+            margin-top: 12px !important;
+            color: #344b60 !important;
+            font-weight: 600;
         }
 
-        .committee-members h3 {
-            color: #173b5b;
-            font-size: 21px;
-            margin: 0 0 12px;
+        .committee-divider {
+            border: none;
+            border-top: 1px solid #e4eaf0;
+            margin: 65px 0;
         }
-
-        .committee-members p {
-            color: #647386;
-            line-height: 1.7;
-            margin-bottom: 20px;
-        }
-
-        .members-placeholder {
-            background: #f3f6f9;
-            border: 1px dashed #aebdca;
-            border-radius: 7px;
-            padding: 22px;
-            color: #647386;
-            text-align: center;
-            line-height: 1.7;
-        }
-
-        /* FINAL MESSAGE */
 
         .committee-note {
-            background: #eaf0f5;
-            border-radius: 9px;
-            padding: 30px;
-            text-align: center;
-        }
-
-        .committee-note h2 {
-            color: #173b5b;
-            margin: 0 0 12px;
-        }
-
-        .committee-note p {
-            color: #647386;
+            background: #f3f6f9;
+            border-left: 4px solid #b28b48;
+            padding: 22px 25px;
+            margin-top: 35px;
+            color: #526273;
             line-height: 1.8;
-            margin: 0;
+            font-size: 14px;
         }
 
-        @media (max-width: 768px) {
-            .committees-hero {
-                padding: 60px 20px;
+        .committees-closing {
+            background: #102d49;
+            color: #ffffff;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .committees-closing h2 {
+            font-size: 27px;
+            margin-bottom: 15px;
+        }
+
+        .committees-closing p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+            color: #dce5ed;
+        }
+
+        @media (max-width: 900px) {
+            .committee-members-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .committees-hero h1 {
+                font-size: 30px;
             }
 
-            .committee-navigation {
-                grid-template-columns: 1fr;
+            .committee-section-header h2 {
+                font-size: 26px;
             }
 
-            .committee-roles {
+            .committee-members-grid {
                 grid-template-columns: 1fr;
             }
 
             .committees-container {
-                padding: 40px 18px 55px;
-            }
-
-            .committee-members {
-                padding: 22px;
+                padding: 45px 18px;
             }
         }
     </style>
@@ -278,7 +201,10 @@
 
 <body>
 
-    <!-- HEADER -->
+    <!-- ==========================================
+         HEADER
+    ========================================== -->
+
     <header class="site-header">
         <div class="header-container">
 
@@ -362,287 +288,384 @@
     </header>
 
 
-    <!-- MAIN CONTENT -->
-    <main class="committees-page">
+    <!-- ==========================================
+         PAGE HERO
+    ========================================== -->
 
-        <!-- HERO -->
-        <section class="committees-hero">
+    <section class="committees-hero">
 
-            <div class="eyebrow">
-                Fifth Edition · IEES 2027
+        <h1>Congress Committees</h1>
+
+        <p>
+            The Fifth International Congress on Energetic and Environmental
+            Systems brings together an international network of academics,
+            researchers and professionals. The committees contribute to the
+            organization, scientific quality and successful delivery of IEES 2027.
+        </p>
+
+    </section>
+
+
+    <main class="committees-container">
+
+
+        <!-- ==========================================
+             01. ORGANIZING COMMITTEE
+        ========================================== -->
+
+        <section class="committee-section" id="organizing">
+
+            <div class="committee-section-header">
+
+                <div class="section-label">
+                    Committee 01
+                </div>
+
+                <h2>Organizing Committee</h2>
+
+                <p>
+                    The Organizing Committee is responsible for coordinating
+                    the overall preparation and implementation of IEES 2027.
+                    Its members oversee the organizational, administrative
+                    and logistical aspects of the Congress.
+                </p>
+
             </div>
 
-            <h1>Congress Committees</h1>
 
-            <p>
-                Meet the academic and organizational teams contributing
-                to the preparation and success of the International Congress
-                on Energetic and Environmental Systems.
-            </p>
+            <div class="committee-members-grid">
+
+                <article class="committee-member">
+                    <div class="member-initial">KB</div>
+                    <span class="member-role">Congress Chair</span>
+                    <h3>Prof. Karim Ben Salem</h3>
+                    <p>University of Gabès</p>
+                    <p>Mechanical Engineering</p>
+                    <p class="member-country">Tunisia</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">MA</div>
+                    <span class="member-role">General Co-Chair</span>
+                    <h3>Prof. Mohamed Amine</h3>
+                    <p>National Engineering School of Sfax</p>
+                    <p>Energy Engineering</p>
+                    <p class="member-country">Tunisia</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">SB</div>
+                    <span class="member-role">General Co-Chair</span>
+                    <h3>Prof. Sofia Benali</h3>
+                    <p>University of Barcelona</p>
+                    <p>Environmental Engineering</p>
+                    <p class="member-country">Spain</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">YT</div>
+                    <span class="member-role">Scientific Coordination</span>
+                    <h3>Dr. Youssef Trabelsi</h3>
+                    <p>University of Sousse</p>
+                    <p>Thermal Engineering</p>
+                    <p class="member-country">Tunisia</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">LM</div>
+                    <span class="member-role">Organization and Logistics</span>
+                    <h3>Dr. Leila Mansouri</h3>
+                    <p>University of Monastir</p>
+                    <p>Industrial Engineering</p>
+                    <p class="member-country">Tunisia</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">AR</div>
+                    <span class="member-role">Communication and Coordination</span>
+                    <h3>Dr. Ahmed Rahmani</h3>
+                    <p>University of Algiers</p>
+                    <p>Energy Systems</p>
+                    <p class="member-country">Algeria</p>
+                </article>
+
+            </div>
 
         </section>
 
 
-        <div class="committees-container">
+        <hr class="committee-divider">
 
-            <!-- INTRODUCTION -->
-            <section class="committee-intro">
 
-                <h2>People Behind IEES 2027</h2>
+        <!-- ==========================================
+             02. SCIENTIFIC COMMITTEE
+        ========================================== -->
+
+        <section class="committee-section" id="scientific">
+
+            <div class="committee-section-header">
+
+                <div class="section-label">
+                    Committee 02
+                </div>
+
+                <h2>Scientific Committee</h2>
 
                 <p>
-                    The Congress brings together an organizing team and
-                    a scientific community whose complementary expertise
-                    supports the planning, coordination and academic
-                    quality of the event.
+                    The Scientific Committee brings together specialists
+                    from different research fields related to energy and
+                    environmental systems. It contributes to the scientific
+                    orientation of the Congress and ensures the relevance
+                    and quality of its technical program.
                 </p>
 
-            </section>
+            </div>
 
 
-            <!-- SECTION LINKS -->
-            <nav class="committee-navigation">
+            <div class="committee-members-grid">
 
-                <a href="#organizing" class="committee-nav-card">
+                <article class="committee-member">
+                    <div class="member-initial">AM</div>
+                    <span class="member-role">Scientific Committee Chair</span>
+                    <h3>Prof. Ahmed Mansour</h3>
+                    <p>University of Tunis El Manar</p>
+                    <p>Renewable Energy Systems</p>
+                    <p class="member-country">Tunisia</p>
+                </article>
 
-                    <div class="number">01 / ORGANIZATION</div>
+                <article class="committee-member">
+                    <div class="member-initial">JC</div>
+                    <span class="member-role">Committee Member</span>
+                    <h3>Prof. Javier Castillo</h3>
+                    <p>University of Seville</p>
+                    <p>Thermal Sciences and Energy</p>
+                    <p class="member-country">Spain</p>
+                </article>
 
-                    <h3>Organizing Committee</h3>
+                <article class="committee-member">
+                    <div class="member-initial">FK</div>
+                    <span class="member-role">Committee Member</span>
+                    <h3>Prof. Fatima Khalil</h3>
+                    <p>Mohammed V University</p>
+                    <p>Environmental Engineering</p>
+                    <p class="member-country">Morocco</p>
+                </article>
 
-                    <p>
-                        Supporting the preparation, coordination and
-                        implementation of the Congress activities.
-                    </p>
+                <article class="committee-member">
+                    <div class="member-initial">RL</div>
+                    <span class="member-role">Committee Member</span>
+                    <h3>Prof. Roberto López</h3>
+                    <p>University of Zaragoza</p>
+                    <p>Energy Conversion Systems</p>
+                    <p class="member-country">Spain</p>
+                </article>
 
-                    <span>Explore the committee ↓</span>
+                <article class="committee-member">
+                    <div class="member-initial">HN</div>
+                    <span class="member-role">Committee Member</span>
+                    <h3>Prof. Hichem Nafti</h3>
+                    <p>University of Carthage</p>
+                    <p>Mechanical Engineering</p>
+                    <p class="member-country">Tunisia</p>
+                </article>
 
-                </a>
+                <article class="committee-member">
+                    <div class="member-initial">EK</div>
+                    <span class="member-role">Committee Member</span>
+                    <h3>Prof. Elena Kovacs</h3>
+                    <p>Budapest University of Technology and Economics</p>
+                    <p>Energy and Process Engineering</p>
+                    <p class="member-country">Hungary</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">OA</div>
+                    <span class="member-role">Committee Member</span>
+                    <h3>Prof. Omar Al-Hassan</h3>
+                    <p>University of Jordan</p>
+                    <p>Hydrogen and Sustainable Energy</p>
+                    <p class="member-country">Jordan</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">MC</div>
+                    <span class="member-role">Committee Member</span>
+                    <h3>Prof. Maria Costa</h3>
+                    <p>University of Porto</p>
+                    <p>Environmental and Materials Engineering</p>
+                    <p class="member-country">Portugal</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">NB</div>
+                    <span class="member-role">Committee Member</span>
+                    <h3>Prof. Nadia Bouzid</h3>
+                    <p>University of Gabès</p>
+                    <p>Thermodynamics and Energy Systems</p>
+                    <p class="member-country">Tunisia</p>
+                </article>
+
+            </div>
+
+        </section>
 
 
-                <a href="#scientific" class="committee-nav-card">
-
-                    <div class="number">02 / SCIENTIFIC EXPERTISE</div>
-
-                    <h3>Scientific Committee</h3>
-
-                    <p>
-                        Contributing to the scientific programme,
-                        academic evaluation and research quality.
-                    </p>
-
-                    <span>Explore the committee ↓</span>
-
-                </a>
-
-            </nav>
+        <hr class="committee-divider">
 
 
-            <!-- ORGANIZING COMMITTEE -->
-            <section class="committee-section" id="organizing">
+        <!-- ==========================================
+             03. REVIEWERS COMMITTEE
+        ========================================== -->
 
-                <div class="committee-section-header">
+        <section class="committee-section" id="reviewers">
 
-                    <div class="section-label">
-                        Committee 01
-                    </div>
+            <div class="committee-section-header">
 
-                    <h2>Organizing Committee</h2>
-
-                    <p>
-                        The Organizing Committee coordinates the
-                        administrative, logistical and practical aspects
-                        of IEES 2027, helping ensure the effective
-                        preparation and implementation of the Congress.
-                    </p>
-
+                <div class="section-label">
+                    Committee 03
                 </div>
 
-
-                <div class="committee-roles">
-
-                    <article class="committee-role">
-
-                        <span class="role-label">Leadership</span>
-
-                        <h3>General Chair</h3>
-
-                        <p>
-                            Name and affiliation to be announced.
-                        </p>
-
-                    </article>
-
-
-                    <article class="committee-role">
-
-                        <span class="role-label">Coordination</span>
-
-                        <h3>Co-Chairs</h3>
-
-                        <p>
-                            Names and affiliations to be announced.
-                        </p>
-
-                    </article>
-
-
-                    <article class="committee-role">
-
-                        <span class="role-label">Organization</span>
-
-                        <h3>Committee Members</h3>
-
-                        <p>
-                            The organizing team members will be announced.
-                        </p>
-
-                    </article>
-
-                </div>
-
-
-                <div class="committee-members">
-
-                    <h3>Organizing Committee Members</h3>
-
-                    <p>
-                        The complete list of members and their
-                        institutional affiliations will be published
-                        following official confirmation.
-                    </p>
-
-                    <div class="members-placeholder">
-                        Organizing Committee members
-                        <br>
-                        To be announced
-                    </div>
-
-                </div>
-
-            </section>
-
-
-            <!-- SCIENTIFIC COMMITTEE -->
-            <section class="committee-section" id="scientific">
-
-                <div class="committee-section-header">
-
-                    <div class="section-label">
-                        Committee 02
-                    </div>
-
-                    <h2>Scientific Committee</h2>
-
-                    <p>
-                        The Scientific Committee contributes to the
-                        academic quality of the Congress through its
-                        scientific expertise, evaluation of submitted
-                        contributions and guidance on the scientific
-                        programme.
-                    </p>
-
-                </div>
-
-
-                <div class="committee-roles">
-
-                    <article class="committee-role">
-
-                        <span class="role-label">Leadership</span>
-
-                        <h3>Scientific Chair</h3>
-
-                        <p>
-                            Name and affiliation to be announced.
-                        </p>
-
-                    </article>
-
-
-                    <article class="committee-role">
-
-                        <span class="role-label">Coordination</span>
-
-                        <h3>Scientific Co-Chairs</h3>
-
-                        <p>
-                            Names and affiliations to be announced.
-                        </p>
-
-                    </article>
-
-
-                    <article class="committee-role">
-
-                        <span class="role-label">Scientific Expertise</span>
-
-                        <h3>Committee Members</h3>
-
-                        <p>
-                            Researchers and academic experts from
-                            relevant scientific disciplines.
-                        </p>
-
-                    </article>
-
-                </div>
-
-
-                <div class="committee-members">
-
-                    <h3>Scientific Committee Members</h3>
-
-                    <p>
-                        The Scientific Committee will bring together
-                        experts in energy, environmental systems,
-                        engineering and related research fields.
-                        The confirmed list will be published here.
-                    </p>
-
-                    <div class="members-placeholder">
-                        Scientific Committee members
-                        <br>
-                        To be announced
-                    </div>
-
-                </div>
-
-            </section>
-
-
-            <!-- CLOSING -->
-            <section class="committee-note">
-
-                <h2>Contributing to Scientific Excellence</h2>
+                <h2>Reviewers Committee</h2>
 
                 <p>
-                    IEES 2027 acknowledges the contribution of its
-                    academic and organizational committees in promoting
-                    scientific exchange, collaboration and innovation
-                    in energy and environmental systems.
+                    The Reviewers Committee plays an essential role in
+                    maintaining the scientific quality of IEES 2027.
+                    Its members are researchers and experts who evaluate
+                    submitted manuscripts according to their expertise,
+                    scientific relevance, originality and technical quality.
                 </p>
 
-            </section>
+            </div>
 
-        </div>
+
+            <div class="committee-members-grid">
+
+                <article class="committee-member">
+                    <div class="member-initial">SR</div>
+                    <span class="member-role">Reviewers Committee Chair</span>
+                    <h3>Prof. Samir Rahal</h3>
+                    <p>University of Sfax</p>
+                    <p>Energy Conversion and Thermal Systems</p>
+                    <p class="member-country">Tunisia</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">AL</div>
+                    <span class="member-role">Senior Reviewer</span>
+                    <h3>Prof. Andrea Lombardi</h3>
+                    <p>Politecnico di Milano</p>
+                    <p>Renewable Energy Technologies</p>
+                    <p class="member-country">Italy</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">MK</div>
+                    <span class="member-role">Senior Reviewer</span>
+                    <h3>Prof. Mehmet Kaya</h3>
+                    <p>Istanbul Technical University</p>
+                    <p>Mechanical and Energy Engineering</p>
+                    <p class="member-country">Türkiye</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">FA</div>
+                    <span class="member-role">Scientific Reviewer</span>
+                    <h3>Dr. Fatima Alami</h3>
+                    <p>University of Hassan II</p>
+                    <p>Environmental and Process Engineering</p>
+                    <p class="member-country">Morocco</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">DP</div>
+                    <span class="member-role">Scientific Reviewer</span>
+                    <h3>Prof. Daniel Pereira</h3>
+                    <p>University of Coimbra</p>
+                    <p>Energy Systems and Sustainability</p>
+                    <p class="member-country">Portugal</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">NA</div>
+                    <span class="member-role">Scientific Reviewer</span>
+                    <h3>Dr. Nour Al-Masri</h3>
+                    <p>University of Sharjah</p>
+                    <p>Smart Energy Systems</p>
+                    <p class="member-country">United Arab Emirates</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">JB</div>
+                    <span class="member-role">Scientific Reviewer</span>
+                    <h3>Prof. Jean Baptiste Moreau</h3>
+                    <p>University of Lorraine</p>
+                    <p>Fluid Mechanics and Heat Transfer</p>
+                    <p class="member-country">France</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">AS</div>
+                    <span class="member-role">Scientific Reviewer</span>
+                    <h3>Prof. Ananya Sharma</h3>
+                    <p>Indian Institute of Technology Delhi</p>
+                    <p>Advanced Materials and Energy</p>
+                    <p class="member-country">India</p>
+                </article>
+
+                <article class="committee-member">
+                    <div class="member-initial">YO</div>
+                    <span class="member-role">Scientific Reviewer</span>
+                    <h3>Dr. Yassine Othmani</h3>
+                    <p>University of Monastir</p>
+                    <p>Energy and Environmental Engineering</p>
+                    <p class="member-country">Tunisia</p>
+                </article>
+
+            </div>
+
+            <div class="committee-note">
+                <strong>Peer-review process:</strong>
+                Submitted contributions will be evaluated by qualified
+                reviewers with expertise in the relevant scientific fields.
+                Further information about the review process will be
+                communicated to authors through the official Congress website.
+            </div>
+
+        </section>
+
 
     </main>
 
 
-    <!-- FOOTER -->
+    <!-- ==========================================
+         CLOSING SECTION
+    ========================================== -->
+
+    <section class="committees-closing">
+
+        <h2>Join the IEES 2027 Scientific Community</h2>
+
+        <p>
+            IEES 2027 welcomes researchers, academics, engineers and
+            professionals working in energy and environmental systems.
+            We look forward to bringing together an international
+            community to exchange knowledge and discuss innovative solutions.
+        </p>
+
+    </section>
+
+
+    <!-- ==========================================
+         FOOTER
+    ========================================== -->
+
     <footer class="site-footer">
-
-        <div class="footer-container">
-
-            <p>
-                © 2027 International Congress on Energetic and
-                Environmental Systems (IEES 2027).
-                All Rights Reserved.
-            </p>
-
-        </div>
-
+        <p>
+            © 2027 IEES – International Congress on Energetic and
+            Environmental Systems. All Rights Reserved.
+        </p>
     </footer>
+
 
     <script src="script.js"></script>
 
