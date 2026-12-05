@@ -151,10 +151,22 @@ header {
     transition: opacity 0.25s ease,
                 transform 0.25s ease,
                 visibility 0.25s ease;
+
     z-index: 1001;
 }
 
-/* PRESERVE THE SMOOTH DROPDOWN HOVER EFFECT */
+/* INVISIBLE HOVER BRIDGE */
+
+.dropdown-menu::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 0;
+    width: 100%;
+    height: 10px;
+}
+
+/* DROPDOWN DISPLAY */
 
 .dropdown:hover > .dropdown-menu,
 .dropdown:focus-within > .dropdown-menu,
@@ -254,7 +266,7 @@ header {
             rgba(7, 20, 35, 0.70) 50%,
             rgba(7, 20, 35, 0.82) 100%
         ),
-       url("./hero-background.jpg.png");
+        url("./hero-background.jpg.png");
 
     background-size: cover;
     background-position: center;
@@ -589,6 +601,7 @@ footer {
     }
 }
 
+
 /* ==========================================
    14. MOBILE NAVIGATION
 ========================================== */
@@ -629,7 +642,7 @@ footer {
         margin: 0;
     }
 
-    /* MOBILE DROPDOWN: OPENED BY THE EXISTING SCRIPT */
+    /* MOBILE DROPDOWN */
 
     .dropdown-menu {
         position: static;
