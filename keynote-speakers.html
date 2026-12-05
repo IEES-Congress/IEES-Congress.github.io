@@ -1,0 +1,805 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keynote Speakers | IEES 2027</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* =====================================
+           IEES 2027 - KEYNOTE SPEAKERS PAGE
+        ===================================== */
+
+        :root {
+            --keynote-navy: #10243b;
+            --keynote-blue: #234d70;
+            --keynote-light: #f3f6f9;
+            --keynote-gold: #bd9b61;
+            --keynote-text: #35465a;
+            --keynote-muted: #718096;
+            --keynote-border: #e1e7ed;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: var(--keynote-text);
+        }
+
+        /* PAGE INTRODUCTION */
+
+        .keynote-hero {
+            position: relative;
+            padding: 95px 20px 85px;
+            background:
+                linear-gradient(115deg,
+                    rgba(9, 27, 47, 0.98),
+                    rgba(26, 58, 86, 0.94));
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .keynote-hero::before {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            border: 1px solid rgba(255,255,255,0.10);
+            border-radius: 50%;
+            top: -230px;
+            right: -80px;
+        }
+
+        .keynote-hero::after {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border: 1px solid rgba(255,255,255,0.09);
+            border-radius: 50%;
+            bottom: -210px;
+            left: -80px;
+        }
+
+        .keynote-hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .keynote-eyebrow {
+            display: inline-block;
+            margin-bottom: 18px;
+            color: #d5bb8c;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .keynote-hero h1 {
+            margin: 0 0 20px;
+            color: #ffffff;
+            font-size: clamp(36px, 5vw, 54px);
+            font-weight: 700;
+            line-height: 1.15;
+        }
+
+        .keynote-hero p {
+            max-width: 720px;
+            margin: auto;
+            color: #d6e0e9;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* INTRODUCTION SECTION */
+
+        .keynote-introduction {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 65px 25px 35px;
+            text-align: center;
+        }
+
+        .keynote-section-label {
+            color: var(--keynote-gold);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+        }
+
+        .keynote-introduction h2 {
+            margin: 13px 0 16px;
+            color: var(--keynote-navy);
+            font-size: 32px;
+        }
+
+        .keynote-introduction p {
+            max-width: 790px;
+            margin: auto;
+            color: var(--keynote-muted);
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        /* SPEAKER PROFILES */
+
+        .keynote-speakers-container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 25px 25px 90px;
+        }
+
+        .keynote-profile {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            margin-bottom: 38px;
+            background: #ffffff;
+            border: 1px solid var(--keynote-border);
+            border-radius: 9px;
+            overflow: hidden;
+            box-shadow: 0 8px 28px rgba(16, 36, 59, 0.055);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .keynote-profile:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(16, 36, 59, 0.10);
+        }
+
+        /* PHOTO PLACEHOLDER */
+
+        .keynote-photo {
+            position: relative;
+            min-height: 390px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background:
+                linear-gradient(145deg, #183650, #0d2035);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .keynote-photo::before {
+            content: "";
+            position: absolute;
+            width: 260px;
+            height: 260px;
+            border: 1px solid rgba(255,255,255,0.13);
+            border-radius: 50%;
+        }
+
+        .keynote-photo::after {
+            content: "";
+            position: absolute;
+            width: 190px;
+            height: 190px;
+            border: 1px solid rgba(189,155,97,0.35);
+            border-radius: 50%;
+        }
+
+        .photo-number {
+            position: relative;
+            z-index: 1;
+            color: var(--keynote-gold);
+            font-family: Georgia, serif;
+            font-size: 70px;
+            font-weight: 400;
+        }
+
+        .photo-caption {
+            position: relative;
+            z-index: 1;
+            margin-top: 8px;
+            color: #d8e1e9;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* SPEAKER INFORMATION */
+
+        .keynote-information {
+            padding: 34px 38px;
+        }
+
+        .speaker-category {
+            display: inline-block;
+            margin-bottom: 15px;
+            padding: 7px 12px;
+            background: #f4f0e8;
+            color: #8b7046;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .speaker-name {
+            margin: 0 0 8px;
+            color: var(--keynote-navy);
+            font-size: 27px;
+            line-height: 1.3;
+        }
+
+        .speaker-affiliation {
+            margin-bottom: 25px;
+            color: var(--keynote-muted);
+            font-size: 13px;
+        }
+
+        .keynote-divider {
+            width: 55px;
+            height: 3px;
+            margin-bottom: 22px;
+            background: var(--keynote-gold);
+        }
+
+        .keynote-title-label {
+            margin-bottom: 9px;
+            color: var(--keynote-blue);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .keynote-title {
+            margin: 0 0 23px;
+            color: var(--keynote-navy);
+            font-family: Georgia, serif;
+            font-size: 21px;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+
+        .biography-heading {
+            margin-bottom: 9px;
+            color: var(--keynote-navy);
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .speaker-biography {
+            margin: 0 0 22px;
+            color: #667587;
+            font-size: 13px;
+            line-height: 1.85;
+        }
+
+        /* KEYWORDS */
+
+        .keywords-heading {
+            margin-bottom: 11px;
+            color: var(--keynote-navy);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .keynote-keywords {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .keynote-keywords span {
+            padding: 7px 11px;
+            border: 1px solid #dce4eb;
+            border-radius: 3px;
+            background: #f7f9fb;
+            color: #526579;
+            font-size: 11px;
+        }
+
+        /* CLOSING SECTION */
+
+        .keynote-closing {
+            padding: 65px 20px;
+            background: var(--keynote-light);
+            text-align: center;
+        }
+
+        .keynote-closing h2 {
+            margin: 0 0 13px;
+            color: var(--keynote-navy);
+            font-size: 27px;
+        }
+
+        .keynote-closing p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--keynote-muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 800px) {
+            .keynote-profile {
+                grid-template-columns: 1fr;
+            }
+
+            .keynote-photo {
+                min-height: 240px;
+            }
+
+            .keynote-information {
+                padding: 28px 24px;
+            }
+
+            .speaker-name {
+                font-size: 24px;
+            }
+
+            .keynote-hero {
+                padding: 75px 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .keynote-introduction h2 {
+                font-size: 26px;
+            }
+
+            .keynote-information {
+                padding: 25px 20px;
+            }
+
+            .keynote-title {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =====================================
+         WEBSITE HEADER
+    ====================================== -->
+
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <img src="./IEES%20LOGO.png" alt="IEES Congress Logo">
+            </a>
+
+            <nav class="main-navigation">
+                <ul class="nav-links">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li class="dropdown">
+                        <a href="about.html">About</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">About the Congress</a></li>
+                            <li><a href="topics.html">Congress Topics</a></li>
+                            <li><a href="important-dates.html">Important Dates</a></li>
+                            <li><a href="venue.html">Venue and Location</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="committees.html">Committees</a></li>
+
+                    <li class="dropdown">
+                        <a href="submission.html">Submission</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="call-for-papers.html">Call for Papers</a></li>
+                            <li><a href="guidelines.html">Submission Guidelines</a></li>
+                            <li><a href="template.html">Paper Template</a></li>
+                            <li><a href="submission.html">Submit Your Paper</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications.html">Publications</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="proceedings.html">Conference Proceedings</a></li>
+                            <li><a href="journals.html">Partner Journals</a></li>
+                            <li><a href="special-issues.html">Special Issues</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="keynote-speakers.html" class="active">Keynote Speakers</a>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="program.html">Program</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="program.html">Congress Schedule</a></li>
+                            <li><a href="scientific-sessions.html">Scientific Sessions</a></li>
+                            <li><a href="special-sessions.html">Special Sessions</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="registration.html">Registration</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="registration-fees.html">Registration Fees</a></li>
+                            <li><a href="registration-procedure.html">Registration Procedure</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+            </nav>
+
+            <a href="submission.html" class="header-button">
+                Submit Your Paper
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- =====================================
+         PAGE HERO
+    ====================================== -->
+
+    <section class="keynote-hero">
+
+        <div class="keynote-hero-content">
+
+            <span class="keynote-eyebrow">
+                IEES 2027 · Distinguished Researchers
+            </span>
+
+            <h1>Keynote Speakers</h1>
+
+            <p>
+                Discover the experts and distinguished researchers
+                who will share their knowledge, present emerging
+                perspectives, and explore new directions in energy
+                and environmental systems.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         INTRODUCTION
+    ====================================== -->
+
+    <section class="keynote-introduction">
+
+        <span class="keynote-section-label">
+            Scientific Excellence
+        </span>
+
+        <h2>Meet Our Keynote Speakers</h2>
+
+        <p>
+            IEES 2027 brings together leading academics, researchers,
+            and professionals to exchange scientific knowledge and
+            discuss innovative solutions to today's energy and
+            environmental challenges. Our keynote sessions will
+            highlight recent advances, emerging technologies, and
+            future research opportunities.
+        </p>
+
+    </section>
+
+
+    <!-- =====================================
+         KEYNOTE SPEAKER PROFILES
+         Provisional content: replace after confirmation
+    ====================================== -->
+
+    <main class="keynote-speakers-container">
+
+
+        <!-- SPEAKER 01 -->
+
+        <article class="keynote-profile">
+
+            <div class="keynote-photo">
+                <span class="photo-number">01</span>
+                <span class="photo-caption">Speaker portrait</span>
+            </div>
+
+            <div class="keynote-information">
+
+                <span class="speaker-category">
+                    Keynote Speaker
+                </span>
+
+                <h2 class="speaker-name">
+                    Speaker Name to Be Announced
+                </h2>
+
+                <div class="speaker-affiliation">
+                    University / Research Institution · Country
+                </div>
+
+                <div class="keynote-divider"></div>
+
+                <div class="keynote-title-label">
+                    Keynote Lecture
+                </div>
+
+                <h3 class="keynote-title">
+                    Renewable Energy Integration and Sustainable
+                    Energy Systems: Challenges and Future Perspectives
+                </h3>
+
+                <h4 class="biography-heading">
+                    Biography
+                </h4>
+
+                <p class="speaker-biography">
+                    The speaker's biography will present their academic
+                    background, current institutional position,
+                    principal research interests, and contributions
+                    to renewable energy technologies and sustainable
+                    energy systems. Further details about their
+                    scientific achievements and professional experience
+                    will be announced following confirmation.
+                </p>
+
+                <div class="keywords-heading">
+                    Keywords
+                </div>
+
+                <div class="keynote-keywords">
+                    <span>Renewable Energy</span>
+                    <span>Energy Transition</span>
+                    <span>Sustainable Systems</span>
+                    <span>Energy Integration</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- SPEAKER 02 -->
+
+        <article class="keynote-profile">
+
+            <div class="keynote-photo">
+                <span class="photo-number">02</span>
+                <span class="photo-caption">Speaker portrait</span>
+            </div>
+
+            <div class="keynote-information">
+
+                <span class="speaker-category">
+                    Keynote Speaker
+                </span>
+
+                <h2 class="speaker-name">
+                    Speaker Name to Be Announced
+                </h2>
+
+                <div class="speaker-affiliation">
+                    University / Research Institution · Country
+                </div>
+
+                <div class="keynote-divider"></div>
+
+                <div class="keynote-title-label">
+                    Keynote Lecture
+                </div>
+
+                <h3 class="keynote-title">
+                    Hydrogen Technologies and Fuel Cells:
+                    Towards a Low-Carbon Energy Future
+                </h3>
+
+                <h4 class="biography-heading">
+                    Biography
+                </h4>
+
+                <p class="speaker-biography">
+                    The speaker's biography will introduce their
+                    academic and professional career, research
+                    specializations, and contributions to hydrogen
+                    production, storage, fuel cell technologies,
+                    and low-carbon energy conversion. Confirmed
+                    biographical information will be added later.
+                </p>
+
+                <div class="keywords-heading">
+                    Keywords
+                </div>
+
+                <div class="keynote-keywords">
+                    <span>Green Hydrogen</span>
+                    <span>Fuel Cells</span>
+                    <span>Electrolysis</span>
+                    <span>Low-Carbon Energy</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- SPEAKER 03 -->
+
+        <article class="keynote-profile">
+
+            <div class="keynote-photo">
+                <span class="photo-number">03</span>
+                <span class="photo-caption">Speaker portrait</span>
+            </div>
+
+            <div class="keynote-information">
+
+                <span class="speaker-category">
+                    Keynote Speaker
+                </span>
+
+                <h2 class="speaker-name">
+                    Speaker Name to Be Announced
+                </h2>
+
+                <div class="speaker-affiliation">
+                    University / Research Institution · Country
+                </div>
+
+                <div class="keynote-divider"></div>
+
+                <div class="keynote-title-label">
+                    Keynote Lecture
+                </div>
+
+                <h3 class="keynote-title">
+                    Advanced Thermal Energy Conversion and
+                    Waste Heat Recovery for Improved Energy Efficiency
+                </h3>
+
+                <h4 class="biography-heading">
+                    Biography
+                </h4>
+
+                <p class="speaker-biography">
+                    The speaker's biography will outline their
+                    academic career, expertise in thermal sciences
+                    and energy conversion, and research contributions
+                    to advanced energy systems. Particular attention
+                    will be given to their work in thermal efficiency,
+                    waste heat recovery, and innovative energy
+                    conversion technologies.
+                </p>
+
+                <div class="keywords-heading">
+                    Keywords
+                </div>
+
+                <div class="keynote-keywords">
+                    <span>Thermal Engineering</span>
+                    <span>Waste Heat Recovery</span>
+                    <span>ORC</span>
+                    <span>Energy Efficiency</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- SPEAKER 04 -->
+
+        <article class="keynote-profile">
+
+            <div class="keynote-photo">
+                <span class="photo-number">04</span>
+                <span class="photo-caption">Speaker portrait</span>
+            </div>
+
+            <div class="keynote-information">
+
+                <span class="speaker-category">
+                    Keynote Speaker
+                </span>
+
+                <h2 class="speaker-name">
+                    Speaker Name to Be Announced
+                </h2>
+
+                <div class="speaker-affiliation">
+                    University / Research Institution · Country
+                </div>
+
+                <div class="keynote-divider"></div>
+
+                <div class="keynote-title-label">
+                    Keynote Lecture
+                </div>
+
+                <h3 class="keynote-title">
+                    Artificial Intelligence and Digital Innovation
+                    for Smart and Sustainable Energy Systems
+                </h3>
+
+                <h4 class="biography-heading">
+                    Biography
+                </h4>
+
+                <p class="speaker-biography">
+                    The speaker's biography will highlight their
+                    academic background, research experience, and
+                    contributions to digital technologies and
+                    intelligent engineering systems. Their profile
+                    will also describe relevant work in artificial
+                    intelligence, data-driven modelling, and smart
+                    energy management.
+                </p>
+
+                <div class="keywords-heading">
+                    Keywords
+                </div>
+
+                <div class="keynote-keywords">
+                    <span>Artificial Intelligence</span>
+                    <span>Smart Energy</span>
+                    <span>Digitalisation</span>
+                    <span>Energy Management</span>
+                </div>
+
+            </div>
+
+        </article>
+
+    </main>
+
+
+    <!-- =====================================
+         CLOSING SECTION
+    ====================================== -->
+
+    <section class="keynote-closing">
+
+        <h2>Knowledge. Innovation. Collaboration.</h2>
+
+        <p>
+            Join leading researchers and professionals at IEES 2027
+            to exchange ideas, explore scientific advances, and
+            contribute to the development of sustainable energy
+            and environmental solutions.
+        </p>
+
+    </section>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>
+                © 2027 International Congress on Energetic and
+                Environmental Systems (IEES 2027).
+                All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
