@@ -8,7 +8,6 @@ document.addEventListener("DOMContentLoaded", function () {
     const navLinks = document.querySelectorAll(".nav-links a");
     const dropdowns = document.querySelectorAll(".nav-links .dropdown");
 
-
     /* ==========================================
        2. DROPDOWN MENU INTERACTIONS
     ========================================== */
@@ -21,29 +20,30 @@ document.addEventListener("DOMContentLoaded", function () {
 
         dropdownLink.addEventListener("click", function (event) {
 
-            // Desktop: allow hover to control dropdowns.
-            if (window.innerWidth > 768) {
-                return;
-            }
+            if (window.innerWidth <= 768) {
 
-            event.preventDefault();
+                const isAlreadyOpen = dropdown.classList.contains("open");
 
-            const isAlreadyOpen = dropdown.classList.contains("open");
+                // First tap: open the dropdown.
+                if (!isAlreadyOpen) {
 
-            // Close all other dropdowns.
-            dropdowns.forEach(function (item) {
-                item.classList.remove("open");
-            });
+                    event.preventDefault();
 
-            // Toggle the selected dropdown.
-            if (!isAlreadyOpen) {
-                dropdown.classList.add("open");
+                    dropdowns.forEach(function (item) {
+                        item.classList.remove("open");
+                    });
+
+                    dropdown.classList.add("open");
+
+                }
+
+                // Second tap: follow the main page link.
+
             }
 
         });
 
     });
-
 
     /* ==========================================
        3. CLOSE DROPDOWNS WHEN CLICKING OUTSIDE
@@ -61,9 +61,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-
     /* ==========================================
-       4. CLOSE DROPDOWNS WHEN CLICKING A LINK
+       4. CLOSE DROPDOWNS WHEN SELECTING A LINK
     ========================================== */
 
     navLinks.forEach(function (link) {
@@ -73,25 +72,32 @@ document.addEventListener("DOMContentLoaded", function () {
             const isDropdownParent =
                 this.parentElement.classList.contains("dropdown");
 
-            // Keep the parent dropdown open when opening it on mobile.
             if (
                 isDropdownParent &&
-                window.innerWidth <= 768
+                window.innerWidth <= 768 &&
+                !this.parentElement.classList.contains("open")
             ) {
                 return;
             }
 
-            dropdowns.forEach(function (dropdown) {
-                dropdown.classList.remove("open");
-            });
+            // Close dropdowns when a submenu or direct link is selected.
+            if (
+                !isDropdownParent ||
+                window.innerWidth > 768
+            ) {
+
+                dropdowns.forEach(function (dropdown) {
+                    dropdown.classList.remove("open");
+                });
+
+            }
 
         });
 
     });
 
-
     /* ==========================================
-       5. SMOOTH SCROLLING
+       5. SMOOTH SCROLLING FOR PAGE ANCHORS
     ========================================== */
 
     const allInternalLinks = document.querySelectorAll('a[href^="#"]');
@@ -115,100 +121,14 @@ document.addEventListener("DOMContentLoaded", function () {
                     block: "start"
                 });
 
-                // Close dropdowns after navigation.
-                dropdowns.forEach(function (dropdown) {
-                    dropdown.classList.remove("open");
-                });
-
             }
 
         });
 
     });
 
-
     /* ==========================================
-       6. ACTIVE NAVIGATION MENU
-    ========================================== */
-
-    const sections = document.querySelectorAll("section[id]");
-
-    function updateActiveLink() {
-
-        let currentSection = "";
-
-        sections.forEach(function (section) {
-
-            const sectionTop =
-                section.getBoundingClientRect().top + window.scrollY - 150;
-
-            const sectionBottom =
-                sectionTop + section.offsetHeight;
-
-            if (
-                window.scrollY >= sectionTop &&
-                window.scrollY < sectionBottom
-            ) {
-                currentSection = section.getAttribute("id");
-            }
-
-        });
-
-        navLinks.forEach(function (link) {
-
-            link.classList.remove("active");
-
-            if (
-                link.getAttribute("href") === "#" + currentSection
-            ) {
-                link.classList.add("active");
-            }
-
-        });
-
-    }
-
-    window.addEventListener("scroll", updateActiveLink);
-
-    updateActiveLink();
-
-
-    /* ==========================================
-       7. HERO BUTTONS SMOOTH SCROLLING
-    ========================================== */
-
-    const heroButtons = document.querySelectorAll(".hero-buttons a");
-
-    heroButtons.forEach(function (button) {
-
-        button.addEventListener("click", function (event) {
-
-            const targetId = this.getAttribute("href");
-
-            if (targetId && targetId.startsWith("#")) {
-
-                const targetSection = document.querySelector(targetId);
-
-                if (targetSection) {
-
-                    event.preventDefault();
-
-                    targetSection.scrollIntoView({
-                        behavior: "smooth",
-                        block: "start"
-                    });
-
-                }
-
-            }
-
-        });
-
-    });
-
-
-    /* ==========================================
-       8. CURRENT YEAR IN FOOTER
+       6. FOOTER YEAR
     ========================================== */
 
     const footer = document.querySelector("footer p");
@@ -222,20 +142,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-
     /* ==========================================
-       9. RESET DROPDOWNS WHEN RESIZING
+       7. RESET DROPDOWNS WHEN RESIZING
     ========================================== */
 
     window.addEventListener("resize", function () {
 
-        if (window.innerWidth > 768) {
-
-            dropdowns.forEach(function (dropdown) {
-                dropdown.classList.remove("open");
-            });
-
-        }
+        dropdowns.forEach(function (dropdown) {
+            dropdown.classList.remove("open");
+        });
 
     });
 
